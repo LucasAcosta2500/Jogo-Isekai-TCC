@@ -1,0 +1,1013 @@
+[gd_scene format=3 uid="uid://bqc4wtf5bywbx"]
+
+[ext_resource type="Texture2D" uid="uid://bd2cii6exuuvj" path="res://Personagens Jogo (TCC)/base_caverna.png" id="1_n0s3s"]
+[ext_resource type="Texture2D" uid="uid://btqf5w6i0q85t" path="res://Personagens Jogo (TCC)/formação_rochosa_de_gelo_pixelada-1.png" id="2_bfpin"]
+[ext_resource type="Texture2D" uid="uid://buesotmv7vj2e" path="res://Personagens Jogo (TCC)/formação_rochosa_de_gelo_pixelada-2.png" id="3_pfror"]
+[ext_resource type="Texture2D" uid="uid://cygjro1r8134h" path="res://Personagens Jogo (TCC)/formação_rochosa_de_gelo_pixelada-3.png" id="4_a7xwe"]
+[ext_resource type="Texture2D" uid="uid://bys11j58v4rr4" path="res://Personagens Jogo (TCC)/formação_rochosa_de_gelo_pixelada-4.png" id="5_gidoi"]
+[ext_resource type="Texture2D" uid="uid://b87rmd0qqos7u" path="res://Personagens Jogo (TCC)/camada_neve.png" id="6_6phae"]
+[ext_resource type="Texture2D" uid="uid://luxe82cx85du" path="res://Personagens Jogo (TCC)/cabana_de_caverna.png" id="7_sybhp"]
+[ext_resource type="Texture2D" uid="uid://s3axw1ykmey2" path="res://Personagens Jogo (TCC)/cama_caverna.png" id="8_56ky7"]
+[ext_resource type="Texture2D" uid="uid://4rls6153h42f" path="res://Personagens Jogo (TCC)/tapete_caverna.png" id="9_x1weo"]
+[ext_resource type="Texture2D" uid="uid://btu1x3ubuugdj" path="res://Personagens Jogo (TCC)/estalagmites_caverna.png" id="10_fs1by"]
+[ext_resource type="Texture2D" uid="uid://bd4kensak3ewr" path="res://Personagens Jogo (TCC)/Kragor (Character SpriteSheet).png" id="11_bfpin"]
+[ext_resource type="Texture2D" uid="uid://caig10sjytk5w" path="res://Morador das Cavernas #1 (Character SpriteSheet).png" id="12_56ky7"]
+[ext_resource type="Texture2D" uid="uid://bcps8gggiocxd" path="res://Morador das Cavernas #2 (Character SpriteSheet).png" id="13_x1weo"]
+[ext_resource type="Texture2D" uid="uid://d4nefim5onj6j" path="res://Morador das Cavernas #3 (Character SpriteSheet).png" id="14_fs1by"]
+[ext_resource type="Texture2D" uid="uid://dt5jng6wwjpsl" path="res://Moradora das Cavernas #1 (Character SpriteSheet).png" id="15_c0sb2"]
+[ext_resource type="Texture2D" uid="uid://cac4643ajun1i" path="res://Moradora das Cavernas #2 (Character SpriteSheet).png" id="16_vavvg"]
+[ext_resource type="Texture2D" uid="uid://ca0mxxuqa3re1" path="res://Moradora das Cavernas #3 (Character SpriteSheet).png" id="17_cau22"]
+[ext_resource type="PackedScene" uid="uid://jjs2mk2a2k6u" path="res://character_body_2d.tscn" id="18_x1weo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mqmxq"]
+size = Vector2(30.327637, 49)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n0s3s"]
+size = Vector2(3101.9663, 1889.8127)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pfror"]
+size = Vector2(631.1151, 728.11536)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a7xwe"]
+size = Vector2(200.23402, 361.88895)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gidoi"]
+size = Vector2(203.24406, 411.28143)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6phae"]
+size = Vector2(1083.7196, 838.7386)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sybhp"]
+size = Vector2(170.93365, 328.34094)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_56ky7"]
+size = Vector2(188.03687, 322.5318)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x1weo"]
+size = Vector2(736.72034, 575.1747)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fs1by"]
+size = Vector2(611.21075, 573.93823)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c0sb2"]
+size = Vector2(73.33728, 205.80792)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vavvg"]
+size = Vector2(119.7749, 304.6428)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cau22"]
+size = Vector2(375.12073, 976.2063)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3mr4l"]
+size = Vector2(1026.3173, 531.2885)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ie4nb"]
+size = Vector2(456.67902, 492.7718)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x4upc"]
+size = Vector2(75.17667, 229.78448)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tp68e"]
+size = Vector2(1331.375, 498.44928)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ewg6s"]
+size = Vector2(380.04187, 454.13635)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ateo5"]
+size = Vector2(451.4859, 495.27798)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_apof2"]
+size = Vector2(81.55786, 235.38013)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3h35v"]
+size = Vector2(1332.1608, 488.01202)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_edq4h"]
+size = Vector2(355.52185, 451.7038)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hupmv"]
+size = Vector2(464.0822, 503.80936)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cin8v"]
+size = Vector2(78.719795, 235.557)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hvq6g"]
+size = Vector2(1953.0038, 265.5243)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1dv6g"]
+size = Vector2(94.12473, 104.311264)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e04yq"]
+size = Vector2(33.123352, 42.93254)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1jhm7"]
+size = Vector2(1057.7803, 850.563)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7sgc2"]
+size = Vector2(171.01465, 307.36346)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d65wy"]
+size = Vector2(232.10022, 292.99695)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aqbui"]
+size = Vector2(733.0427, 573.7611)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fo6io"]
+size = Vector2(1337.7483, 283.6455)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qqspm"]
+size = Vector2(1037.7748, 517.4847)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_afhtx"]
+size = Vector2(614.31085, 754.0897)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kgvrf"]
+size = Vector2(165.53171, 339.54346)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4k5ai"]
+size = Vector2(194.25806, 245.6784)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e5fwp"]
+size = Vector2(128.36743, 159.91278)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wr1xf"]
+size = Vector2(696.0984, 498.48483)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ee2vt"]
+size = Vector2(554.8339, 552.4346)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hoowo"]
+size = Vector2(142.99251, 223.51599)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b7mtw"]
+size = Vector2(85.536285, 189.88257)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bfpin"]
+size = Vector2(3181.817, 1892.949)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j0yky"]
+size = Vector2(2171.2212, 251.19366)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_koner"]
+size = Vector2(74.15094, 81.31476)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ii8d6"]
+size = Vector2(67.410034, 13.169853)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q4j8e"]
+size = Vector2(31.373901, 31.897614)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2mjvh"]
+size = Vector2(53.023743, 18.12365)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g34nq"]
+size = Vector2(15.044029, 13.638876)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pfror"]
+atlas = ExtResource("11_bfpin")
+region = Rect2(0, 649, 69, 59)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a7xwe"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pfror")
+}],
+"loop": true,
+"name": &"Kragor_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_slbud"]
+size = Vector2(1242.5, 2115)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oas4r"]
+size = Vector2(273, 146)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_68wve"]
+size = Vector2(249, 137.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tjvko"]
+size = Vector2(141, 120)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x0wr2"]
+size = Vector2(153.5, 132)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dos6n"]
+size = Vector2(1237, 2740)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mqmxq"]
+atlas = ExtResource("12_56ky7")
+region = Rect2(0, 576, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_katof"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mqmxq")
+}],
+"loop": true,
+"name": &"Morador1_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y5vl1"]
+size = Vector2(1038, 2101)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7jc6b"]
+size = Vector2(1645, 557.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ctvtk"]
+atlas = ExtResource("13_x1weo")
+region = Rect2(0, 640, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kkx6g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ctvtk")
+}],
+"loop": true,
+"name": &"Morador2_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iwgxg"]
+size = Vector2(1133, 2064)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pcdu6"]
+size = Vector2(117, 179.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5uhya"]
+size = Vector2(231, 150)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3tdn8"]
+size = Vector2(219.5, 127)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yfye3"]
+size = Vector2(126, 93)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4u0m4"]
+size = Vector2(1137, 2564)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eib3g"]
+atlas = ExtResource("14_fs1by")
+region = Rect2(0, 576, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7x0mg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eib3g")
+}],
+"loop": true,
+"name": &"Morador3_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qs2fi"]
+size = Vector2(847, 2028)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d1fo4"]
+size = Vector2(1375, 527.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vbxam"]
+atlas = ExtResource("15_c0sb2")
+region = Rect2(0, 640, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iaa6o"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vbxam")
+}],
+"loop": true,
+"name": &"Moradora1_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_teikc"]
+size = Vector2(1021.5, 1813)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf27f"]
+size = Vector2(221.25, 194)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g2n78"]
+size = Vector2(183.5, 117)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ykrqj"]
+size = Vector2(196, 127.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nvmhd"]
+size = Vector2(230, 158)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cg8md"]
+size = Vector2(1022, 2305)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pmbrg"]
+atlas = ExtResource("16_vavvg")
+region = Rect2(0, 640, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fwe1a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pmbrg")
+}],
+"loop": true,
+"name": &"Moradora2_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fihr2"]
+size = Vector2(1109, 2035)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bkgtu"]
+size = Vector2(1106, 2656)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s1e6v"]
+atlas = ExtResource("17_cau22")
+region = Rect2(0, 576, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_76gb2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s1e6v")
+}],
+"loop": true,
+"name": &"Moradora3_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dv2j2"]
+size = Vector2(920, 2021)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8jyyj"]
+size = Vector2(243, 149)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xikxl"]
+size = Vector2(159, 150)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vhwen"]
+size = Vector2(273, 144)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ej2gl"]
+size = Vector2(178, 134)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_afbdv"]
+size = Vector2(202.5, 186.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_th836"]
+size = Vector2(2377, 781)
+
+[node name="Map2" type="Node2D" unique_id=459721111]
+
+[node name="Player" parent="." unique_id=1991125683 instance=ExtResource("18_x1weo")]
+z_index = 2
+position = Vector2(-38521, -8703)
+rotation = 3.1415927
+scale = Vector2(47.952545, -45.450607)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=740229923]
+position = Vector2(0.72991943, 8.514732)
+scale = Vector2(0.99999994, 0.99999994)
+zoom = Vector2(0.09, 0.09)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=2076935085]
+position = Vector2(-1.0635643, 7.106617)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_mqmxq")
+
+[node name="PontoEntradaCaverna2" type="Marker2D" parent="." unique_id=78395403]
+position = Vector2(-39162, -8177.999)
+
+[node name="BaseCaverna" type="Sprite2D" parent="." unique_id=772234214]
+position = Vector2(22456.5, -7812.0005)
+scale = Vector2(15.942332, 8.274364)
+texture = ExtResource("1_n0s3s")
+
+[node name="Area2D" type="Area2D" parent="BaseCaverna" unique_id=907438764]
+scale = Vector2(1.0000001, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BaseCaverna/Area2D" unique_id=1296629534]
+z_index = 1
+position = Vector2(-0.11328125, -0.7859497)
+scale = Vector2(1.0000007, 0.99999964)
+shape = SubResource("RectangleShape2D_n0s3s")
+
+[node name="CamadaNeve5" type="Sprite2D" parent="." unique_id=135696226]
+z_index = 1
+position = Vector2(-24105.498, -7516)
+scale = Vector2(21.97591, 12.127931)
+texture = ExtResource("6_6phae")
+
+[node name="FormaçãoRochosaDeGeloPixelada1" type="Sprite2D" parent="." unique_id=826049169]
+z_index = 1
+position = Vector2(3434.498, -15244.6875)
+scale = Vector2(4.8992653, 4.150445)
+texture = ExtResource("2_bfpin")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="FormaçãoRochosaDeGeloPixelada1" unique_id=1840898276]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada1/StaticBody2D" unique_id=1552620405]
+position = Vector2(-2.1431274, -15.013184)
+shape = SubResource("RectangleShape2D_pfror")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada1/StaticBody2D" unique_id=586358472]
+position = Vector2(413.3274, 165.44922)
+shape = SubResource("RectangleShape2D_a7xwe")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada1/StaticBody2D" unique_id=1150440127]
+position = Vector2(-419.3745, 129.42896)
+shape = SubResource("RectangleShape2D_gidoi")
+
+[node name="FormaçãoRochosaDeGeloPixelada2" type="Sprite2D" parent="." unique_id=506133959]
+z_index = 1
+position = Vector2(39025.5, -15033.387)
+scale = Vector2(8.447754, 6.4179726)
+texture = ExtResource("3_pfror")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="FormaçãoRochosaDeGeloPixelada2" unique_id=824738256]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada2/StaticBody2D" unique_id=691890791]
+position = Vector2(12.666016, -28.375732)
+shape = SubResource("RectangleShape2D_6phae")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada2/StaticBody2D" unique_id=1983630794]
+position = Vector2(640.70264, 196.28369)
+shape = SubResource("RectangleShape2D_sybhp")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada2/StaticBody2D" unique_id=1817863125]
+position = Vector2(-622.79956, 213.36719)
+shape = SubResource("RectangleShape2D_56ky7")
+
+[node name="FormaçãoRochosaDeGeloPixelada3" type="Sprite2D" parent="." unique_id=357048553]
+z_index = 1
+position = Vector2(9797.499, -14808.455)
+scale = Vector2(6.8357, 4.2995644)
+texture = ExtResource("4_a7xwe")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="FormaçãoRochosaDeGeloPixelada3" unique_id=647092503]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada3/StaticBody2D" unique_id=1511805392]
+position = Vector2(-17.189209, -34.432373)
+shape = SubResource("RectangleShape2D_x1weo")
+
+[node name="FormaçãoRochosaDeGeloPixelada4" type="Sprite2D" parent="." unique_id=1570722869]
+z_index = 1
+position = Vector2(26125, -14911)
+scale = Vector2(8.106857, 4.3001204)
+texture = ExtResource("5_gidoi")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="FormaçãoRochosaDeGeloPixelada4" unique_id=1267292566]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada4/StaticBody2D" unique_id=610481746]
+position = Vector2(-17.824707, -32.790283)
+shape = SubResource("RectangleShape2D_fs1by")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada4/StaticBody2D" unique_id=1683154709]
+position = Vector2(-360.2793, 127.78711)
+shape = SubResource("RectangleShape2D_c0sb2")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada4/StaticBody2D" unique_id=1540439201]
+position = Vector2(347.91528, 101.15967)
+shape = SubResource("RectangleShape2D_vavvg")
+
+[node name="CamadaNeve" type="Sprite2D" parent="." unique_id=295618417]
+position = Vector2(40236.5, -6602.242)
+scale = Vector2(8.027342, 5.2612166)
+texture = ExtResource("6_6phae")
+
+[node name="CamadaNeve2" type="Sprite2D" parent="." unique_id=1566240470]
+position = Vector2(40484.5, -3371.0288)
+scale = Vector2(7.76876, 4.15315)
+texture = ExtResource("6_6phae")
+
+[node name="CabanaDeCaverna" type="Sprite2D" parent="." unique_id=1932317422]
+z_index = 2
+position = Vector2(18704, -12953.001)
+scale = Vector2(7.834812, 4.515436)
+texture = ExtResource("7_sybhp")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="CabanaDeCaverna" unique_id=789538095]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CabanaDeCaverna/StaticBody2D" unique_id=1148366897]
+position = Vector2(531.9209, -37.2063)
+shape = SubResource("RectangleShape2D_cau22")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="CabanaDeCaverna/StaticBody2D" unique_id=780985965]
+position = Vector2(-168.79785, -256.12134)
+shape = SubResource("RectangleShape2D_3mr4l")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="CabanaDeCaverna/StaticBody2D" unique_id=680291498]
+position = Vector2(-495.86328, 253.45459)
+shape = SubResource("RectangleShape2D_ie4nb")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="CabanaDeCaverna/StaticBody2D" unique_id=1317399567]
+position = Vector2(187.17773, 120.301025)
+shape = SubResource("RectangleShape2D_x4upc")
+
+[node name="CabanaDeCaverna2" type="Sprite2D" parent="." unique_id=989426829]
+z_index = 1
+position = Vector2(40834.57, -10930.7705)
+scale = Vector2(7.7123275, 4.098723)
+texture = ExtResource("7_sybhp")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="CabanaDeCaverna2" unique_id=1239529966]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CabanaDeCaverna2/StaticBody2D" unique_id=438256956]
+position = Vector2(3.5566406, -254.89307)
+scale = Vector2(1, 0.9999999)
+shape = SubResource("RectangleShape2D_tp68e")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="CabanaDeCaverna2/StaticBody2D" unique_id=256243763]
+position = Vector2(531.8667, 220.08691)
+scale = Vector2(1, 0.9999999)
+shape = SubResource("RectangleShape2D_ewg6s")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="CabanaDeCaverna2/StaticBody2D" unique_id=1451172170]
+position = Vector2(-493.18066, 242.94556)
+scale = Vector2(1, 0.9999999)
+shape = SubResource("RectangleShape2D_ateo5")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="CabanaDeCaverna2/StaticBody2D" unique_id=2013127245]
+position = Vector2(190.46436, 107.68994)
+scale = Vector2(1, 0.9999999)
+shape = SubResource("RectangleShape2D_apof2")
+
+[node name="CabanaDeCaverna3" type="Sprite2D" parent="." unique_id=990754584]
+z_index = 1
+position = Vector2(6720.998, -11797)
+scale = Vector2(7.4060135, 4.68431)
+texture = ExtResource("7_sybhp")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="CabanaDeCaverna3" unique_id=2143387750]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CabanaDeCaverna3/StaticBody2D" unique_id=1656196726]
+position = Vector2(-0.53985596, -257.6687)
+shape = SubResource("RectangleShape2D_3h35v")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="CabanaDeCaverna3/StaticBody2D" unique_id=1598229057]
+position = Vector2(533.9582, 211.99341)
+shape = SubResource("RectangleShape2D_edq4h")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="CabanaDeCaverna3/StaticBody2D" unique_id=1708893929]
+position = Vector2(-501.2817, 240.3772)
+shape = SubResource("RectangleShape2D_hupmv")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="CabanaDeCaverna3/StaticBody2D" unique_id=1832652587]
+position = Vector2(188.56317, 103.59888)
+shape = SubResource("RectangleShape2D_cin8v")
+
+[node name="CamaCaverna" type="Sprite2D" parent="." unique_id=1182620129]
+position = Vector2(40149.5, -6955.9517)
+scale = Vector2(3.9450853, 3.0947173)
+texture = ExtResource("8_56ky7")
+
+[node name="CamaCaverna2" type="Sprite2D" parent="." unique_id=1576334957]
+position = Vector2(40697.5, -3691.859)
+scale = Vector2(3.683765, 2.7738492)
+texture = ExtResource("8_56ky7")
+
+[node name="CamadaNeve3" type="Sprite2D" parent="." unique_id=18830072]
+position = Vector2(29851, -10665)
+scale = Vector2(6.9433603, 4.2973456)
+texture = ExtResource("6_6phae")
+
+[node name="CamaCaverna3" type="Sprite2D" parent="." unique_id=1672433350]
+position = Vector2(29848, -11233)
+scale = Vector2(3.236754, 3.0794961)
+texture = ExtResource("8_56ky7")
+
+[node name="TapeteCaverna" type="Sprite2D" parent="." unique_id=1943671137]
+position = Vector2(24062, -5474)
+scale = Vector2(12.488206, 8.999448)
+texture = ExtResource("9_x1weo")
+
+[node name="EstalagmitesCaverna2" type="Sprite2D" parent="." unique_id=1088356151]
+z_index = 1
+position = Vector2(22455.5, -1097)
+scale = Vector2(22.801565, 6.1258926)
+texture = ExtResource("10_fs1by")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="EstalagmitesCaverna2" unique_id=227592255]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EstalagmitesCaverna2/StaticBody2D" unique_id=1595510451]
+position = Vector2(-108.037415, 46.15056)
+scale = Vector2(1.0000001, 0.99999964)
+shape = SubResource("RectangleShape2D_hvq6g")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="EstalagmitesCaverna2/StaticBody2D" unique_id=547410667]
+position = Vector2(12.881226, -138.83696)
+shape = SubResource("RectangleShape2D_1dv6g")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="EstalagmitesCaverna2/StaticBody2D" unique_id=1208276353]
+position = Vector2(-50.926636, -107.49455)
+shape = SubResource("RectangleShape2D_e04yq")
+
+[node name="FormaçãoRochosaDeGeloPixelada5" type="Sprite2D" parent="." unique_id=568730966]
+z_index = 1
+position = Vector2(17386, -15747)
+scale = Vector2(5.770575, 3.3413186)
+texture = ExtResource("3_pfror")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="FormaçãoRochosaDeGeloPixelada5" unique_id=241854714]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada5/StaticBody2D" unique_id=1110009566]
+position = Vector2(29.459717, -26.335938)
+scale = Vector2(1, 0.99999976)
+shape = SubResource("RectangleShape2D_1jhm7")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada5/StaticBody2D" unique_id=1834375442]
+position = Vector2(644.4026, 189.59619)
+scale = Vector2(1, 0.99999976)
+shape = SubResource("RectangleShape2D_7sgc2")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada5/StaticBody2D" unique_id=826481013]
+position = Vector2(-615.07324, 206.05762)
+scale = Vector2(1, 0.99999976)
+shape = SubResource("RectangleShape2D_d65wy")
+
+[node name="FormaçãoRochosaDeGeloPixelada6" type="Sprite2D" parent="." unique_id=153211817]
+z_index = 1
+position = Vector2(31478.5, -15091)
+scale = Vector2(4.162109, 3.1250005)
+texture = ExtResource("4_a7xwe")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="FormaçãoRochosaDeGeloPixelada6" unique_id=411886813]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FormaçãoRochosaDeGeloPixelada6/StaticBody2D" unique_id=927966992]
+position = Vector2(-18.259766, -20.958984)
+scale = Vector2(0.999999, 0.9999996)
+shape = SubResource("RectangleShape2D_aqbui")
+
+[node name="CamadaNeve4" type="Sprite2D" parent="." unique_id=531296781]
+position = Vector2(7189.002, -2955.0005)
+scale = Vector2(7.9023447, 4.294433)
+texture = ExtResource("6_6phae")
+
+[node name="CamaCaverna4" type="Sprite2D" parent="." unique_id=166015665]
+position = Vector2(7562.997, -3233.9995)
+scale = Vector2(3.9272842, 2.419391)
+texture = ExtResource("8_56ky7")
+
+[node name="BaseCaverna2" type="Sprite2D" parent="." unique_id=1727779776]
+position = Vector2(-23557.498, -7782.501)
+scale = Vector2(13.715529, 8.261123)
+texture = ExtResource("1_n0s3s")
+
+[node name="FormaçãoRochosaDeGeloPixelada5" type="Sprite2D" parent="BaseCaverna2" unique_id=403624298]
+z_index = 2
+position = Vector2(-205.01527, -942.06836)
+scale = Vector2(0.7656844, 0.37326545)
+texture = ExtResource("3_pfror")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada5" unique_id=751926207]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada5/StaticBody2D" unique_id=875904346]
+position = Vector2(27.650146, 219.12158)
+scale = Vector2(0.9999988, 1)
+shape = SubResource("RectangleShape2D_fo6io")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada5/StaticBody2D" unique_id=1645197523]
+position = Vector2(35.84253, -181.44385)
+scale = Vector2(0.999999, 1)
+shape = SubResource("RectangleShape2D_qqspm")
+
+[node name="FormaçãoRochosaDeGeloPixelada1" type="Sprite2D" parent="BaseCaverna2" unique_id=657522307]
+z_index = 2
+position = Vector2(-1185.1558, -925.7707)
+scale = Vector2(0.6005017, 0.48844236)
+texture = ExtResource("2_bfpin")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada1" unique_id=1100361612]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada1/StaticBody2D" unique_id=466789800]
+position = Vector2(-6.82959, 1.3598633)
+shape = SubResource("RectangleShape2D_afhtx")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada1/StaticBody2D" unique_id=844243946]
+position = Vector2(382.28857, 205.91455)
+shape = SubResource("RectangleShape2D_kgvrf")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada1/StaticBody2D" unique_id=603183713]
+position = Vector2(-410.9126, 223.92896)
+shape = SubResource("RectangleShape2D_4k5ai")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada1/StaticBody2D" unique_id=184729720]
+position = Vector2(-378.7705, 21.133057)
+shape = SubResource("RectangleShape2D_e5fwp")
+
+[node name="FormaçãoRochosaDeGeloPixelada6" type="Sprite2D" parent="BaseCaverna2" unique_id=811672833]
+z_index = 2
+position = Vector2(1529.7976, -885.4001)
+scale = Vector2(0.5228411, 0.33594832)
+texture = ExtResource("4_a7xwe")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada6" unique_id=170038283]
+position = Vector2(-687.2387, 36.869484)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada6/StaticBody2D" unique_id=1732715691]
+position = Vector2(669.10376, -31.721191)
+scale = Vector2(0.9999999, 1)
+shape = SubResource("RectangleShape2D_wr1xf")
+
+[node name="FormaçãoRochosaDeGeloPixelada7" type="Sprite2D" parent="BaseCaverna2" unique_id=1532804589]
+z_index = 2
+position = Vector2(816.5023, -895.1066)
+scale = Vector2(0.83772427, 0.45585713)
+texture = ExtResource("5_gidoi")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada7" unique_id=883900763]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada7/StaticBody2D" unique_id=306781268]
+position = Vector2(-15.912048, -24.100098)
+shape = SubResource("RectangleShape2D_ee2vt")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada7/StaticBody2D" unique_id=278999659]
+position = Vector2(334.15308, 76.535645)
+shape = SubResource("RectangleShape2D_hoowo")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="BaseCaverna2/FormaçãoRochosaDeGeloPixelada7/StaticBody2D" unique_id=1258897032]
+position = Vector2(-337.39307, 130.69287)
+shape = SubResource("RectangleShape2D_b7mtw")
+
+[node name="Area2D" type="Area2D" parent="BaseCaverna2" unique_id=1598049140]
+position = Vector2(-37.350708, -3.6716309)
+scale = Vector2(0.9760022, 0.99611044)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BaseCaverna2/Area2D" unique_id=709017821]
+z_index = 1
+position = Vector2(37.598633, 4.777466)
+scale = Vector2(1.0000002, 0.99999875)
+shape = SubResource("RectangleShape2D_bfpin")
+
+[node name="EstalagmitesCaverna" type="Sprite2D" parent="." unique_id=921334712]
+z_index = 2
+position = Vector2(-23530.998, -1356.0005)
+scale = Vector2(19.596687, 8.276483)
+texture = ExtResource("10_fs1by")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="EstalagmitesCaverna" unique_id=1567926455]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EstalagmitesCaverna/StaticBody2D" unique_id=1201630929]
+position = Vector2(-0.7467041, 40.053352)
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_j0yky")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="EstalagmitesCaverna/StaticBody2D" unique_id=1764853332]
+position = Vector2(5.466919, -126.32172)
+scale = Vector2(0.99999964, 0.9999998)
+shape = SubResource("RectangleShape2D_koner")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="EstalagmitesCaverna/StaticBody2D" unique_id=1859728863]
+position = Vector2(3.0830078, -173.32234)
+scale = Vector2(0.9999996, 0.99999976)
+shape = SubResource("RectangleShape2D_ii8d6")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="EstalagmitesCaverna/StaticBody2D" unique_id=950208168]
+position = Vector2(-47.32483, -101.37149)
+scale = Vector2(0.99999994, 0.9999998)
+shape = SubResource("RectangleShape2D_q4j8e")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="EstalagmitesCaverna/StaticBody2D" unique_id=1381848832]
+position = Vector2(2.4663086, -189.08992)
+scale = Vector2(0.99999964, 0.99999976)
+shape = SubResource("RectangleShape2D_2mjvh")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="EstalagmitesCaverna/StaticBody2D" unique_id=1665794273]
+position = Vector2(-38.966187, -124.274826)
+scale = Vector2(0.9999996, 0.99999976)
+shape = SubResource("RectangleShape2D_g34nq")
+
+[node name="KragorCaverna" type="CharacterBody2D" parent="." unique_id=388321883]
+position = Vector2(28904, -12651)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="KragorCaverna" unique_id=622086439]
+z_index = 2
+position = Vector2(258, -51.914417)
+scale = Vector2(41.258545, 41.63002)
+sprite_frames = SubResource("SpriteFrames_a7xwe")
+animation = &"Kragor_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KragorCaverna" unique_id=68445197]
+z_index = 2
+position = Vector2(135.25, -107.5)
+shape = SubResource("RectangleShape2D_slbud")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="KragorCaverna" unique_id=1718628734]
+z_index = 2
+position = Vector2(896.5, 180)
+shape = SubResource("RectangleShape2D_oas4r")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="KragorCaverna" unique_id=1231777947]
+z_index = 2
+position = Vector2(1159.5, 107.875)
+shape = SubResource("RectangleShape2D_68wve")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="KragorCaverna" unique_id=258373534]
+z_index = 2
+position = Vector2(1353.5, 29)
+shape = SubResource("RectangleShape2D_tjvko")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="KragorCaverna" unique_id=1810911627]
+z_index = 2
+position = Vector2(-561.25, 711)
+shape = SubResource("RectangleShape2D_x0wr2")
+
+[node name="Area2D" type="Area2D" parent="KragorCaverna" unique_id=534498383]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KragorCaverna/Area2D" unique_id=337161426]
+z_index = 2
+position = Vector2(138.5, 206)
+shape = SubResource("RectangleShape2D_dos6n")
+
+[node name="CavernaMorador1" type="CharacterBody2D" parent="." unique_id=613560311]
+position = Vector2(43780, -6922)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CavernaMorador1" unique_id=1833061811]
+z_index = 1
+position = Vector2(68.99902, -421)
+scale = Vector2(45.29682, 43.39062)
+sprite_frames = SubResource("SpriteFrames_katof")
+animation = &"Morador1_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMorador1" unique_id=1835496629]
+z_index = 1
+position = Vector2(54, -168.5)
+shape = SubResource("RectangleShape2D_y5vl1")
+
+[node name="Area2D" type="Area2D" parent="CavernaMorador1" unique_id=1884244114]
+position = Vector2(30, 199)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMorador1/Area2D" unique_id=1157821554]
+z_index = 2
+position = Vector2(-278.5, 405.75)
+shape = SubResource("RectangleShape2D_7jc6b")
+
+[node name="CavernaMorador2" type="CharacterBody2D" parent="." unique_id=336462458]
+position = Vector2(18351, -11430)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CavernaMorador2" unique_id=954168637]
+z_index = 2
+position = Vector2(30.000732, -251.99982)
+scale = Vector2(36.843773, 43.54687)
+sprite_frames = SubResource("SpriteFrames_kkx6g")
+animation = &"Morador2_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMorador2" unique_id=14072265]
+z_index = 2
+position = Vector2(30, 33)
+shape = SubResource("RectangleShape2D_iwgxg")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="CavernaMorador2" unique_id=1239783329]
+z_index = 2
+position = Vector2(-590.5, 821.75)
+shape = SubResource("RectangleShape2D_pcdu6")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="CavernaMorador2" unique_id=844285199]
+z_index = 2
+position = Vector2(708.5, 300)
+shape = SubResource("RectangleShape2D_5uhya")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="CavernaMorador2" unique_id=697881904]
+z_index = 2
+position = Vector2(933.25, 220.5)
+shape = SubResource("RectangleShape2D_3tdn8")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="CavernaMorador2" unique_id=1488228555]
+z_index = 2
+position = Vector2(1107, 154.5)
+shape = SubResource("RectangleShape2D_yfye3")
+
+[node name="Area2D" type="Area2D" parent="CavernaMorador2" unique_id=993892041]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMorador2/Area2D" unique_id=2021860568]
+z_index = 2
+position = Vector2(29.5, 286)
+shape = SubResource("RectangleShape2D_4u0m4")
+
+[node name="CavernaMorador3" type="CharacterBody2D" parent="." unique_id=518337843]
+position = Vector2(44384, -3379)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CavernaMorador3" unique_id=418330540]
+position = Vector2(21.999512, -829.9999)
+scale = Vector2(39.644516, 41.57031)
+sprite_frames = SubResource("SpriteFrames_7x0mg")
+animation = &"Morador3_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMorador3" unique_id=821751560]
+position = Vector2(79.5, -576)
+shape = SubResource("RectangleShape2D_qs2fi")
+
+[node name="Area2D" type="Area2D" parent="CavernaMorador3" unique_id=960948880]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMorador3/Area2D" unique_id=21340995]
+position = Vector2(-185.5, 174.75)
+shape = SubResource("RectangleShape2D_d1fo4")
+
+[node name="CavernaMoradora1" type="CharacterBody2D" parent="." unique_id=1529309990]
+z_index = 1
+position = Vector2(6560, -9659)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CavernaMoradora1" unique_id=143296970]
+position = Vector2(117.625, -461.24957)
+scale = Vector2(36.79297, 38.242172)
+sprite_frames = SubResource("SpriteFrames_iaa6o")
+animation = &"Moradora1_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMoradora1" unique_id=1539080433]
+position = Vector2(89.75, -238.5)
+shape = SubResource("RectangleShape2D_teikc")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="CavernaMoradora1" unique_id=1836634350]
+position = Vector2(-535.625, 488)
+shape = SubResource("RectangleShape2D_yf27f")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="CavernaMoradora1" unique_id=1533455355]
+position = Vector2(692.75, 54)
+shape = SubResource("RectangleShape2D_g2n78")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="CavernaMoradora1" unique_id=739279705]
+position = Vector2(886, -4.875)
+shape = SubResource("RectangleShape2D_ykrqj")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="CavernaMoradora1" unique_id=864664217]
+position = Vector2(1100, -90)
+shape = SubResource("RectangleShape2D_nvmhd")
+
+[node name="Area2D" type="Area2D" parent="CavernaMoradora1" unique_id=1597259514]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMoradora1/Area2D" unique_id=2107022658]
+position = Vector2(90, 1.5)
+shape = SubResource("RectangleShape2D_cg8md")
+
+[node name="CavernaMoradora2" type="CharacterBody2D" parent="." unique_id=317728383]
+position = Vector2(26473, -10636)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CavernaMoradora2" unique_id=1988137099]
+z_index = 1
+position = Vector2(-24.000092, -593.9999)
+scale = Vector2(39.085938, 42.226563)
+sprite_frames = SubResource("SpriteFrames_fwe1a")
+animation = &"Moradora2_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMoradora2" unique_id=253417794]
+z_index = 1
+position = Vector2(-26.5, -344.5)
+shape = SubResource("RectangleShape2D_fihr2")
+
+[node name="Area2D" type="Area2D" parent="CavernaMoradora2" unique_id=1943504365]
+position = Vector2(-5, 230)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMoradora2/Area2D" unique_id=1688719839]
+position = Vector2(-22, -264)
+shape = SubResource("RectangleShape2D_bkgtu")
+
+[node name="CavernaMoradora3" type="CharacterBody2D" parent="." unique_id=1958313920]
+position = Vector2(7706, -3316)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CavernaMoradora3" unique_id=512647784]
+z_index = 1
+position = Vector2(-51.000153, -812.9999)
+scale = Vector2(40.25391, 42.63281)
+sprite_frames = SubResource("SpriteFrames_76gb2")
+animation = &"Moradora3_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMoradora3" unique_id=67731496]
+z_index = 1
+position = Vector2(-34, -547.5)
+shape = SubResource("RectangleShape2D_dv2j2")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="CavernaMoradora3" unique_id=1558209953]
+z_index = 1
+position = Vector2(547.5, 44.5)
+shape = SubResource("RectangleShape2D_8jyyj")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="CavernaMoradora3" unique_id=190951730]
+z_index = 1
+position = Vector2(748.5, 99)
+shape = SubResource("RectangleShape2D_xikxl")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="CavernaMoradora3" unique_id=506029189]
+z_index = 1
+position = Vector2(-630.5, -389)
+shape = SubResource("RectangleShape2D_vhwen")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="CavernaMoradora3" unique_id=224689001]
+z_index = 1
+position = Vector2(-855, -471)
+shape = SubResource("RectangleShape2D_ej2gl")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="CavernaMoradora3" unique_id=1573355130]
+z_index = 1
+position = Vector2(-1045.75, -544.25)
+shape = SubResource("RectangleShape2D_afbdv")
+
+[node name="Area2D" type="Area2D" parent="CavernaMoradora3" unique_id=678077950]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMoradora3/Area2D" unique_id=622846045]
+z_index = 1
+position = Vector2(-761.5, 73.5)
+shape = SubResource("RectangleShape2D_th836")

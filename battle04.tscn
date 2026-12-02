@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://ihvo640bohs3"]
+
+[ext_resource type="Texture2D" uid="uid://bgas7p4wqvvvm" path="res://interior_de_castelo_com_tapete_vermelho.png" id="1_yu5ya"]
+
+[node name="Battle4" type="Node2D" unique_id=1182686578]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1277867765]
+position = Vector2(575.49994, 321.99997)
+scale = Vector2(0.68122, 0.67587674)
+
+[node name="InteriorDeCasteloComTapeteVermelho" type="Sprite2D" parent="." unique_id=940387257]
+position = Vector2(576, 324.99997)
+scale = Vector2(0.68660283, 0.68225294)
+texture = ExtResource("1_yu5ya")

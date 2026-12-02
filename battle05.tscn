@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cl6epeqx45oud"]
+
+[ext_resource type="Texture2D" uid="uid://bxx8ljrylgor5" path="res://parede_de_masmorra_com_estandartes_vermelhos.png" id="1_dsbfd"]
+
+[node name="Battle5" type="Node2D" unique_id=1832576775]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2027777910]
+position = Vector2(575.5, 322.50003)
+scale = Vector2(0.73372394, 0.6142579)
+
+[node name="ParedeDeMasmorraComEstandartesVermelhos" type="Sprite2D" parent="." unique_id=90025416]
+position = Vector2(575.00006, 322.00003)
+scale = Vector2(0.7486979, 0.63085943)
+texture = ExtResource("1_dsbfd")

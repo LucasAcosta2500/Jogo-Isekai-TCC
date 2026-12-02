@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cse7m8momnh7t"]
+
+[ext_resource type="Texture2D" uid="uid://bcuhj1yq0317f" path="res://praia_batalha.png" id="1_ikomq"]
+[ext_resource type="Texture2D" uid="uid://bn73c5dtfj1rg" path="res://Personagens Jogo (TCC)/mar_oceano.png" id="2_ioqjd"]
+[ext_resource type="Texture2D" uid="uid://bvjvq6naoaur6" path="res://Céu.png" id="3_cdchf"]
+
+[node name="Battle3" type="Node2D" unique_id=450492400]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=580697171]
+position = Vector2(566.5, 320)
+scale = Vector2(0.48107398, 0.7838542)
+
+[node name="PraiaBatalha" type="Sprite2D" parent="." unique_id=597490171]
+position = Vector2(566.49994, 523)
+scale = Vector2(0.50660205, 0.31510413)
+texture = ExtResource("1_ikomq")
+
+[node name="MarOceano" type="Sprite2D" parent="." unique_id=1036500453]
+position = Vector2(566.49994, 377.75)
+scale = Vector2(0.46113774, 0.04023436)
+texture = ExtResource("2_ioqjd")
+
+[node name="Céu" type="Sprite2D" parent="." unique_id=1961901243]
+position = Vector2(566.5, 174.49998)
+scale = Vector2(0.74934894, 0.34667966)
+texture = ExtResource("3_cdchf")

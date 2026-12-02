@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cfsjne6oobxjh"]
+
+[ext_resource type="Script" uid="uid://dlsrb4o8ciupx" path="res://TesteTeclado.gd" id="1_ubkf7"]
+
+[node name="TesteTeclado_tscn" type="Node2D" unique_id=299467513]
+script = ExtResource("1_ubkf7")

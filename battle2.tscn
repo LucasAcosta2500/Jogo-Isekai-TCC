@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cdqucfxmis8sf"]
+
+[ext_resource type="Texture2D" uid="uid://bd2cii6exuuvj" path="res://Personagens Jogo (TCC)/base_caverna.png" id="1_q64cd"]
+[ext_resource type="Texture2D" uid="uid://iftmd3kmvljp" path="res://Personagens Jogo (TCC)/parede_caverna.png" id="2_cjk5g"]
+[ext_resource type="Texture2D" uid="uid://b87rmd0qqos7u" path="res://Personagens Jogo (TCC)/camada_neve.png" id="3_aiy4x"]
+
+[node name="Battle2" type="Node2D" unique_id=179027810]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=75429549]
+position = Vector2(568, 314)
+
+[node name="BaseCaverna" type="Sprite2D" parent="." unique_id=1019919552]
+position = Vector2(567, 499.5)
+scale = Vector2(0.369201, 0.14459744)
+texture = ExtResource("1_q64cd")
+
+[node name="ParedeCaverna" type="Sprite2D" parent="." unique_id=2020463351]
+position = Vector2(567.00006, 178.99997)
+scale = Vector2(0.6459977, 0.4148816)
+texture = ExtResource("2_cjk5g")
+
+[node name="CamadaNeve" type="Sprite2D" parent="." unique_id=883639420]
+position = Vector2(557.99994, 499.00006)
+scale = Vector2(0.54394525, 0.45239255)
+texture = ExtResource("3_aiy4x")

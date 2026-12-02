@@ -1,0 +1,406 @@
+[gd_scene format=3 uid="uid://c8kchms680n5t"]
+
+[ext_resource type="Texture2D" uid="uid://d25ri3k068ume" path="res://Personagens Jogo (TCC)/masmorra_subterranea.png" id="1_7stlr"]
+[ext_resource type="Texture2D" uid="uid://dv74mnibh3ox3" path="res://Mordrak (Character SpriteSheet).png" id="2_7vqiv"]
+[ext_resource type="Texture2D" uid="uid://230c5yqehy56" path="res://Prisioneira da Masmorra #1 (Character SpriteSheet).png" id="3_k46bt"]
+[ext_resource type="Texture2D" uid="uid://pwjc6ah47ccp" path="res://Prisioneira da Masmorra #2 (Character SpriteSheet).png" id="4_fsh31"]
+[ext_resource type="Texture2D" uid="uid://bo2poocwe5t6e" path="res://Prisioneira da Masmorra #3 (Character SpriteSheet).png" id="5_w3a7s"]
+[ext_resource type="Texture2D" uid="uid://qgsdj16dqcny" path="res://Prisioneiro da Masmorra #1 (Character SpriteSheet).png" id="6_rbouu"]
+[ext_resource type="Texture2D" uid="uid://crh5kah5tp76j" path="res://Prisioneiro da Masmorra #2 (Character SpriteSheet).png" id="7_c5dhh"]
+[ext_resource type="Texture2D" uid="uid://bcdenme5fd61a" path="res://Prisioneiro da Masmorra #3 (Character SpriteSheet).png" id="8_oynmw"]
+[ext_resource type="PackedScene" uid="uid://jjs2mk2a2k6u" path="res://character_body_2d.tscn" id="9_k46bt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7stlr"]
+size = Vector2(204.13135, 136.0926)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5mf56"]
+size = Vector2(1658.4232, 329.34607)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ere45"]
+size = Vector2(159.15329, 154.82016)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gnt8x"]
+size = Vector2(115.32853, 320.30518)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_205c6"]
+atlas = ExtResource("2_7vqiv")
+region = Rect2(0, 576, 64, 72)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gnt8x"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_205c6")
+}],
+"loop": true,
+"name": &"Mordrak_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w6qpk"]
+size = Vector2(49, 129)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xbgdx"]
+size = Vector2(17, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gagga"]
+size = Vector2(13, 7)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4v8st"]
+size = Vector2(19, 57)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d46la"]
+size = Vector2(7, 29)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_muv7d"]
+size = Vector2(109, 43)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qrhnp"]
+atlas = ExtResource("3_k46bt")
+region = Rect2(0, 640, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h04w8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qrhnp")
+}],
+"loop": true,
+"name": &"Prisioneira1_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l6vgr"]
+size = Vector2(63, 100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aigfd"]
+size = Vector2(63, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tyrrj"]
+atlas = ExtResource("4_fsh31")
+region = Rect2(0, 704, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_777u2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tyrrj")
+}],
+"loop": true,
+"name": &"Prisioneira2_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eh1vt"]
+size = Vector2(40, 96)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6va4r"]
+size = Vector2(10, 47)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wb3k6"]
+size = Vector2(19.5, 7)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5s7bv"]
+size = Vector2(68, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f5vg8"]
+atlas = ExtResource("5_w3a7s")
+region = Rect2(0, 640, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2mimk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f5vg8")
+}],
+"loop": true,
+"name": &"Prisioneira3_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y8nof"]
+size = Vector2(54, 88)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rn1m8"]
+size = Vector2(54, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_whdm7"]
+atlas = ExtResource("6_rbouu")
+region = Rect2(0, 576, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u3na1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_whdm7")
+}],
+"loop": true,
+"name": &"Prisioneiro1_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2j67j"]
+size = Vector2(50, 102)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p1q48"]
+size = Vector2(6, 25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7kaph"]
+size = Vector2(23, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jcyqg"]
+size = Vector2(97, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8838v"]
+atlas = ExtResource("7_c5dhh")
+region = Rect2(0, 640, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1a5yt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8838v")
+}],
+"loop": true,
+"name": &"Prisioneiro2_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_84vog"]
+size = Vector2(52, 85)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yoeti"]
+size = Vector2(52, 115)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cwscn"]
+atlas = ExtResource("8_oynmw")
+region = Rect2(0, 704, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ko073"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cwscn")
+}],
+"loop": true,
+"name": &"Prisioneiro3_Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5qmuu"]
+size = Vector2(46, 84)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_27q3a"]
+size = Vector2(82, 27)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fsh31"]
+size = Vector2(30.327637, 49)
+
+[node name="Map4" type="Node2D" unique_id=1472778301]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1367612449]
+position = Vector2(721, 377)
+rotation = -3.1415925
+scale = Vector2(47.95254, -45.450603)
+zoom = Vector2(0.8, 0.87)
+
+[node name="MasmorraSubterranea" type="Sprite2D" parent="." unique_id=1584454251]
+position = Vector2(720, 380)
+scale = Vector2(0.8670886, 0.7742616)
+texture = ExtResource("1_7stlr")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="MasmorraSubterranea" unique_id=1310367259]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MasmorraSubterranea/StaticBody2D" unique_id=139843219]
+position = Vector2(643.8212, -177.82831)
+shape = SubResource("RectangleShape2D_7stlr")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="MasmorraSubterranea/StaticBody2D" unique_id=728943463]
+position = Vector2(0.8651123, -312.55588)
+shape = SubResource("RectangleShape2D_5mf56")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="MasmorraSubterranea/StaticBody2D" unique_id=905097544]
+position = Vector2(-507.73352, -178.15121)
+shape = SubResource("RectangleShape2D_ere45")
+
+[node name="Area2D" type="Area2D" parent="MasmorraSubterranea" unique_id=1303252455]
+position = Vector2(-0.28832117, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MasmorraSubterranea/Area2D" unique_id=1557279409]
+position = Vector2(-644.97437, -288.01636)
+shape = SubResource("RectangleShape2D_gnt8x")
+
+[node name="MordrakMasmorra" type="CharacterBody2D" parent="." unique_id=1428798496]
+position = Vector2(1356, 613)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="MordrakMasmorra" unique_id=1924752538]
+position = Vector2(-6.9999847, -40.000008)
+scale = Vector2(2.359375, 2.6388888)
+sprite_frames = SubResource("SpriteFrames_gnt8x")
+animation = &"Mordrak_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MordrakMasmorra" unique_id=1591305495]
+position = Vector2(-6.5, -33.5)
+shape = SubResource("RectangleShape2D_w6qpk")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="MordrakMasmorra" unique_id=2141944866]
+position = Vector2(26.5, -3)
+shape = SubResource("RectangleShape2D_xbgdx")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="MordrakMasmorra" unique_id=226436224]
+position = Vector2(41.5, 0.5)
+shape = SubResource("RectangleShape2D_gagga")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="MordrakMasmorra" unique_id=1359155617]
+position = Vector2(-40.5, -15.5)
+shape = SubResource("RectangleShape2D_4v8st")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="MordrakMasmorra" unique_id=2064082482]
+position = Vector2(-53.5, -10)
+shape = SubResource("RectangleShape2D_d46la")
+
+[node name="Area2D" type="Area2D" parent="MordrakMasmorra" unique_id=847986681]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MordrakMasmorra/Area2D" unique_id=908333124]
+position = Vector2(-36.5, 9.5)
+shape = SubResource("RectangleShape2D_muv7d")
+
+[node name="PrisioneiraMasmorra1" type="CharacterBody2D" parent="." unique_id=1843333326]
+position = Vector2(549, 366)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PrisioneiraMasmorra1" unique_id=330520514]
+position = Vector2(-1.0000138, -27.999996)
+scale = Vector2(2.054687, 2.0234373)
+sprite_frames = SubResource("SpriteFrames_h04w8")
+animation = &"Prisioneira1_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiraMasmorra1" unique_id=747006668]
+position = Vector2(-0.5, -16)
+shape = SubResource("RectangleShape2D_l6vgr")
+
+[node name="Area2D" type="Area2D" parent="PrisioneiraMasmorra1" unique_id=1455379164]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiraMasmorra1/Area2D" unique_id=787389938]
+position = Vector2(-0.5, 3)
+shape = SubResource("RectangleShape2D_aigfd")
+
+[node name="PrisioneiraMasmorra2" type="CharacterBody2D" parent="." unique_id=301195838]
+position = Vector2(48, 512)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PrisioneiraMasmorra2" unique_id=1244691014]
+position = Vector2(9.249994, -29.000013)
+scale = Vector2(2.0234373, 1.9687501)
+sprite_frames = SubResource("SpriteFrames_777u2")
+animation = &"Prisioneira2_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiraMasmorra2" unique_id=732061167]
+position = Vector2(7, -17)
+shape = SubResource("RectangleShape2D_eh1vt")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="PrisioneiraMasmorra2" unique_id=574062845]
+position = Vector2(-18, -31.5)
+shape = SubResource("RectangleShape2D_6va4r")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="PrisioneiraMasmorra2" unique_id=1969264789]
+position = Vector2(36.75, -1.5)
+shape = SubResource("RectangleShape2D_wb3k6")
+
+[node name="Area2D" type="Area2D" parent="PrisioneiraMasmorra2" unique_id=622077492]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiraMasmorra2/Area2D" unique_id=668851152]
+position = Vector2(21, 16.5)
+shape = SubResource("RectangleShape2D_5s7bv")
+
+[node name="PrisioneiraMasmorra3" type="CharacterBody2D" parent="." unique_id=1944525410]
+position = Vector2(980, 341)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PrisioneiraMasmorra3" unique_id=757008219]
+position = Vector2(-2, -15)
+scale = Vector2(1.9375, 1.90625)
+sprite_frames = SubResource("SpriteFrames_2mimk")
+animation = &"Prisioneira3_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiraMasmorra3" unique_id=1415768431]
+position = Vector2(-2, -2)
+shape = SubResource("RectangleShape2D_y8nof")
+
+[node name="Area2D" type="Area2D" parent="PrisioneiraMasmorra3" unique_id=344488573]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiraMasmorra3/Area2D" unique_id=1939946613]
+position = Vector2(-2, 16)
+shape = SubResource("RectangleShape2D_rn1m8")
+
+[node name="PrisioneiroMasmorra1" type="CharacterBody2D" parent="." unique_id=721385321]
+position = Vector2(1336, 399)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PrisioneiroMasmorra1" unique_id=159531696]
+position = Vector2(2.9999714, -25.000008)
+scale = Vector2(2.703124, 2.1406252)
+sprite_frames = SubResource("SpriteFrames_u3na1")
+animation = &"Prisioneiro1_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiroMasmorra1" unique_id=356088221]
+position = Vector2(2, -12)
+shape = SubResource("RectangleShape2D_2j67j")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="PrisioneiroMasmorra1" unique_id=1933055036]
+position = Vector2(30, -3.5)
+shape = SubResource("RectangleShape2D_p1q48")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="PrisioneiroMasmorra1" unique_id=1931569659]
+position = Vector2(-34.5, 4.5)
+shape = SubResource("RectangleShape2D_7kaph")
+
+[node name="Area2D" type="Area2D" parent="PrisioneiroMasmorra1" unique_id=529453596]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiroMasmorra1/Area2D" unique_id=588147812]
+position = Vector2(-21.5, 24)
+shape = SubResource("RectangleShape2D_jcyqg")
+
+[node name="PrisioneiroMasmorra2" type="CharacterBody2D" parent="." unique_id=144985404]
+position = Vector2(759, 416)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PrisioneiroMasmorra2" unique_id=750685495]
+position = Vector2(1, -32)
+scale = Vector2(1.78125, 1.8125)
+sprite_frames = SubResource("SpriteFrames_1a5yt")
+animation = &"Prisioneiro2_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiroMasmorra2" unique_id=822725675]
+position = Vector2(1, -20.5)
+shape = SubResource("RectangleShape2D_84vog")
+
+[node name="Area2D" type="Area2D" parent="PrisioneiroMasmorra2" unique_id=1897423791]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiroMasmorra2/Area2D" unique_id=845687330]
+position = Vector2(1, -5.5)
+shape = SubResource("RectangleShape2D_yoeti")
+
+[node name="PrisioneiroMasmorra3" type="CharacterBody2D" parent="." unique_id=940029009]
+position = Vector2(61, 650)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PrisioneiroMasmorra3" unique_id=202202931]
+position = Vector2(-2.2499952, -23.875023)
+scale = Vector2(2.1328123, 1.6601568)
+sprite_frames = SubResource("SpriteFrames_ko073")
+animation = &"Prisioneiro3_Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiroMasmorra3" unique_id=842165084]
+position = Vector2(-5, -16)
+shape = SubResource("RectangleShape2D_5qmuu")
+
+[node name="Area2D" type="Area2D" parent="PrisioneiroMasmorra3" unique_id=989032297]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiroMasmorra3/Area2D" unique_id=1069627453]
+position = Vector2(13, 12.5)
+shape = SubResource("RectangleShape2D_27q3a")
+
+[node name="Player" parent="." unique_id=1991125683 instance=ExtResource("9_k46bt")]
+z_index = 1
+position = Vector2(152, 308)
+rotation = 3.1415927
+scale = Vector2(2.055, -2.023)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1208127980]
+position = Vector2(0.044708252, 6.380554)
+shape = SubResource("RectangleShape2D_fsh31")
