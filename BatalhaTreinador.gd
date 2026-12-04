@@ -5,9 +5,13 @@ var batalha_iniciada = false
 
 func _ready():
 	body_entered.connect(_on_body_entered)
-
+	print("ÁREA DE BATALHA ATIVADA: ", get_parent().name)
 
 func _on_body_entered(body):
+	if GameData.treinadores_derrotados.has(get_parent().name):
+		return
+	
+	print("ALGO/ALGUÉM ENTROU NA ÁREA: ", body.name)
 
 	if body.name != "Player":
 		return

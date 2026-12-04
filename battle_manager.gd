@@ -124,13 +124,24 @@ var criatura_gelo = CreatureData.new()
 
 func _ready():
 
+	# Botão ATACAR
+	if not attack_button.pressed.is_connected(_on_atacar_pressed):
+		attack_button.pressed.connect(_on_atacar_pressed)
+
+	# Botão CRIATURAS
 	if not creatures_button.pressed.is_connected(_on_creatures_pressed):
 		creatures_button.pressed.connect(_on_creatures_pressed)
 
+	# Botão BOLSA
 	if not bag_button.pressed.is_connected(_on_bolsa_pressed):
 		bag_button.pressed.connect(_on_bolsa_pressed)
-		
+
+	# Botão FUGIR
+	if not run_button.pressed.is_connected(_on_fugir_pressed):
+		run_button.pressed.connect(_on_fugir_pressed)
+
 	allied_character.visible = false
+
 	camera.enabled = true
 	camera.make_current()
 
@@ -138,17 +149,17 @@ func _ready():
 	criar_interface_bolsa()
 
 	configurar_creatures()
-	
+
 	posicionar_personagens()
 
 	battle_type = get_tree().get_meta("tipo_batalha", "wild")
-	
+
 	iniciar_batalha()
-	
+
 	atualizar_interface()
-	
+
 	criar_interface_creatures()
-	
+
 	maca = GameData.maca
 	ameixa = GameData.ameixa
 	limao = GameData.limao
@@ -1271,24 +1282,15 @@ func _on_item_bolsa_pressed(item: String):
 func quantidade_item(item: String) -> int:
 
 	match item:
-		"Poção":
-			return pocao
-		"Super Poção":
-			return super_pocao
-		"Restaurador":
-			return restaurador
-		"Reviver":
-			return reviver
-		"Maçã":
-			return maca
-		"Limão":
-			return limao
-		"Ameixa":
-			return ameixa
-		"Batata Cozida":
-			return batata_cozida
-		"Tomate":
-			return tomate
+		"pocao": return pocao
+		"super_pocao": return super_pocao
+		"restaurador": return restaurador
+		"reviver": return reviver
+		"maca": return maca
+		"limao": return limao
+		"ameixa": return ameixa
+		"batata_cozida": return batata_cozida
+		"tomate": return tomate
 
 	return 0
 	
@@ -1443,7 +1445,7 @@ func _on_alvo_item_selecionado(alvo: Variant):
 
 		var porcentagem = porcentagem_cura(item_em_uso)
 
-		if alvo == "jogador":
+		if typeof(alvo) == TYPE_STRING and alvo == "jogador":
 
 			if player_hp >= player_max_hp:
 				mostrar_texto("O jogador já está com a vida cheia!")

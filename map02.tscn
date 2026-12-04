@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bd2cii6exuuvj" path="res://Personagens Jogo (TCC)/base_caverna.png" id="1_n0s3s"]
 [ext_resource type="Texture2D" uid="uid://btqf5w6i0q85t" path="res://Personagens Jogo (TCC)/formação_rochosa_de_gelo_pixelada-1.png" id="2_bfpin"]
+[ext_resource type="AudioStream" uid="uid://c2y1gggpqn1oh" path="res://audio/passos_caverna.mp3" id="2_c0sb2"]
 [ext_resource type="Texture2D" uid="uid://buesotmv7vj2e" path="res://Personagens Jogo (TCC)/formação_rochosa_de_gelo_pixelada-2.png" id="3_pfror"]
 [ext_resource type="Texture2D" uid="uid://cygjro1r8134h" path="res://Personagens Jogo (TCC)/formação_rochosa_de_gelo_pixelada-3.png" id="4_a7xwe"]
 [ext_resource type="Texture2D" uid="uid://bys11j58v4rr4" path="res://Personagens Jogo (TCC)/formação_rochosa_de_gelo_pixelada-4.png" id="5_gidoi"]
@@ -14,10 +15,12 @@
 [ext_resource type="Texture2D" uid="uid://caig10sjytk5w" path="res://Morador das Cavernas #1 (Character SpriteSheet).png" id="12_56ky7"]
 [ext_resource type="Texture2D" uid="uid://bcps8gggiocxd" path="res://Morador das Cavernas #2 (Character SpriteSheet).png" id="13_x1weo"]
 [ext_resource type="Texture2D" uid="uid://d4nefim5onj6j" path="res://Morador das Cavernas #3 (Character SpriteSheet).png" id="14_fs1by"]
+[ext_resource type="Script" uid="uid://c2bqrwxok521a" path="res://BatalhaTreinador.gd" id="14_vavvg"]
 [ext_resource type="Texture2D" uid="uid://dt5jng6wwjpsl" path="res://Moradora das Cavernas #1 (Character SpriteSheet).png" id="15_c0sb2"]
 [ext_resource type="Texture2D" uid="uid://cac4643ajun1i" path="res://Moradora das Cavernas #2 (Character SpriteSheet).png" id="16_vavvg"]
 [ext_resource type="Texture2D" uid="uid://ca0mxxuqa3re1" path="res://Moradora das Cavernas #3 (Character SpriteSheet).png" id="17_cau22"]
 [ext_resource type="PackedScene" uid="uid://jjs2mk2a2k6u" path="res://character_body_2d.tscn" id="18_x1weo"]
+[ext_resource type="AudioStream" uid="uid://dfjcvdnal3hmf" path="res://audio/goteira_caverna.mp3" id="19_fs1by"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mqmxq"]
 size = Vector2(30.327637, 49)
@@ -366,8 +369,9 @@ size = Vector2(2377, 781)
 [node name="Player" parent="." unique_id=1991125683 instance=ExtResource("18_x1weo")]
 z_index = 2
 position = Vector2(-38521, -8703)
-rotation = 3.1415927
-scale = Vector2(47.952545, -45.450607)
+scale = Vector2(47.953, 45.451)
+speed = 1650.0
+run_speed = 2750.0
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=740229923]
 position = Vector2(0.72991943, 8.514732)
@@ -378,6 +382,11 @@ zoom = Vector2(0.09, 0.09)
 position = Vector2(-1.0635643, 7.106617)
 scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("RectangleShape2D_mqmxq")
+
+[node name="SomPassosCaverna" type="AudioStreamPlayer" parent="Player" unique_id=126328078]
+stream = ExtResource("2_c0sb2")
+volume_db = 12.0
+parameters/looping = true
 
 [node name="PontoEntradaCaverna2" type="Marker2D" parent="." unique_id=78395403]
 position = Vector2(-39162, -8177.999)
@@ -817,6 +826,7 @@ position = Vector2(-561.25, 711)
 shape = SubResource("RectangleShape2D_x0wr2")
 
 [node name="Area2D" type="Area2D" parent="KragorCaverna" unique_id=534498383]
+script = ExtResource("14_vavvg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="KragorCaverna/Area2D" unique_id=337161426]
 z_index = 2
@@ -840,6 +850,7 @@ shape = SubResource("RectangleShape2D_y5vl1")
 
 [node name="Area2D" type="Area2D" parent="CavernaMorador1" unique_id=1884244114]
 position = Vector2(30, 199)
+script = ExtResource("14_vavvg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMorador1/Area2D" unique_id=1157821554]
 z_index = 2
@@ -882,6 +893,7 @@ position = Vector2(1107, 154.5)
 shape = SubResource("RectangleShape2D_yfye3")
 
 [node name="Area2D" type="Area2D" parent="CavernaMorador2" unique_id=993892041]
+script = ExtResource("14_vavvg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMorador2/Area2D" unique_id=2021860568]
 z_index = 2
@@ -902,6 +914,7 @@ position = Vector2(79.5, -576)
 shape = SubResource("RectangleShape2D_qs2fi")
 
 [node name="Area2D" type="Area2D" parent="CavernaMorador3" unique_id=960948880]
+script = ExtResource("14_vavvg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMorador3/Area2D" unique_id=21340995]
 position = Vector2(-185.5, 174.75)
@@ -938,6 +951,7 @@ position = Vector2(1100, -90)
 shape = SubResource("RectangleShape2D_nvmhd")
 
 [node name="Area2D" type="Area2D" parent="CavernaMoradora1" unique_id=1597259514]
+script = ExtResource("14_vavvg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMoradora1/Area2D" unique_id=2107022658]
 position = Vector2(90, 1.5)
@@ -960,6 +974,7 @@ shape = SubResource("RectangleShape2D_fihr2")
 
 [node name="Area2D" type="Area2D" parent="CavernaMoradora2" unique_id=1943504365]
 position = Vector2(-5, 230)
+script = ExtResource("14_vavvg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMoradora2/Area2D" unique_id=1688719839]
 position = Vector2(-22, -264)
@@ -1006,8 +1021,14 @@ position = Vector2(-1045.75, -544.25)
 shape = SubResource("RectangleShape2D_afbdv")
 
 [node name="Area2D" type="Area2D" parent="CavernaMoradora3" unique_id=678077950]
+script = ExtResource("14_vavvg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CavernaMoradora3/Area2D" unique_id=622846045]
 z_index = 1
 position = Vector2(-761.5, 73.5)
 shape = SubResource("RectangleShape2D_th836")
+
+[node name="SomGoteira" type="AudioStreamPlayer" parent="." unique_id=264160435]
+stream = ExtResource("19_fs1by")
+autoplay = true
+parameters/looping = true

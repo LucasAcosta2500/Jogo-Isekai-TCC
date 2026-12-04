@@ -1,14 +1,17 @@
 [gd_scene format=3 uid="uid://c8kchms680n5t"]
 
 [ext_resource type="Texture2D" uid="uid://d25ri3k068ume" path="res://Personagens Jogo (TCC)/masmorra_subterranea.png" id="1_7stlr"]
+[ext_resource type="Script" uid="uid://bfmv4hrem7rn1" path="res://map_04.gd" id="1_w3a7s"]
 [ext_resource type="Texture2D" uid="uid://dv74mnibh3ox3" path="res://Mordrak (Character SpriteSheet).png" id="2_7vqiv"]
 [ext_resource type="Texture2D" uid="uid://230c5yqehy56" path="res://Prisioneira da Masmorra #1 (Character SpriteSheet).png" id="3_k46bt"]
 [ext_resource type="Texture2D" uid="uid://pwjc6ah47ccp" path="res://Prisioneira da Masmorra #2 (Character SpriteSheet).png" id="4_fsh31"]
+[ext_resource type="Script" uid="uid://c2bqrwxok521a" path="res://BatalhaTreinador.gd" id="4_rbouu"]
 [ext_resource type="Texture2D" uid="uid://bo2poocwe5t6e" path="res://Prisioneira da Masmorra #3 (Character SpriteSheet).png" id="5_w3a7s"]
 [ext_resource type="Texture2D" uid="uid://qgsdj16dqcny" path="res://Prisioneiro da Masmorra #1 (Character SpriteSheet).png" id="6_rbouu"]
 [ext_resource type="Texture2D" uid="uid://crh5kah5tp76j" path="res://Prisioneiro da Masmorra #2 (Character SpriteSheet).png" id="7_c5dhh"]
 [ext_resource type="Texture2D" uid="uid://bcdenme5fd61a" path="res://Prisioneiro da Masmorra #3 (Character SpriteSheet).png" id="8_oynmw"]
 [ext_resource type="PackedScene" uid="uid://jjs2mk2a2k6u" path="res://character_body_2d.tscn" id="9_k46bt"]
+[ext_resource type="AudioStream" uid="uid://500r58ei0mlj" path="res://audio/masmorra_.mp3" id="10_fsh31"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7stlr"]
 size = Vector2(204.13135, 136.0926)
@@ -197,6 +200,7 @@ size = Vector2(82, 27)
 size = Vector2(30.327637, 49)
 
 [node name="Map4" type="Node2D" unique_id=1472778301]
+script = ExtResource("1_w3a7s")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1367612449]
 position = Vector2(721, 377)
@@ -260,6 +264,7 @@ position = Vector2(-53.5, -10)
 shape = SubResource("RectangleShape2D_d46la")
 
 [node name="Area2D" type="Area2D" parent="MordrakMasmorra" unique_id=847986681]
+script = ExtResource("4_rbouu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MordrakMasmorra/Area2D" unique_id=908333124]
 position = Vector2(-36.5, 9.5)
@@ -279,6 +284,7 @@ position = Vector2(-0.5, -16)
 shape = SubResource("RectangleShape2D_l6vgr")
 
 [node name="Area2D" type="Area2D" parent="PrisioneiraMasmorra1" unique_id=1455379164]
+script = ExtResource("4_rbouu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiraMasmorra1/Area2D" unique_id=787389938]
 position = Vector2(-0.5, 3)
@@ -306,6 +312,7 @@ position = Vector2(36.75, -1.5)
 shape = SubResource("RectangleShape2D_wb3k6")
 
 [node name="Area2D" type="Area2D" parent="PrisioneiraMasmorra2" unique_id=622077492]
+script = ExtResource("4_rbouu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiraMasmorra2/Area2D" unique_id=668851152]
 position = Vector2(21, 16.5)
@@ -325,6 +332,7 @@ position = Vector2(-2, -2)
 shape = SubResource("RectangleShape2D_y8nof")
 
 [node name="Area2D" type="Area2D" parent="PrisioneiraMasmorra3" unique_id=344488573]
+script = ExtResource("4_rbouu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiraMasmorra3/Area2D" unique_id=1939946613]
 position = Vector2(-2, 16)
@@ -352,6 +360,7 @@ position = Vector2(-34.5, 4.5)
 shape = SubResource("RectangleShape2D_7kaph")
 
 [node name="Area2D" type="Area2D" parent="PrisioneiroMasmorra1" unique_id=529453596]
+script = ExtResource("4_rbouu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiroMasmorra1/Area2D" unique_id=588147812]
 position = Vector2(-21.5, 24)
@@ -371,6 +380,7 @@ position = Vector2(1, -20.5)
 shape = SubResource("RectangleShape2D_84vog")
 
 [node name="Area2D" type="Area2D" parent="PrisioneiroMasmorra2" unique_id=1897423791]
+script = ExtResource("4_rbouu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiroMasmorra2/Area2D" unique_id=845687330]
 position = Vector2(1, -5.5)
@@ -390,6 +400,7 @@ position = Vector2(-5, -16)
 shape = SubResource("RectangleShape2D_5qmuu")
 
 [node name="Area2D" type="Area2D" parent="PrisioneiroMasmorra3" unique_id=989032297]
+script = ExtResource("4_rbouu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PrisioneiroMasmorra3/Area2D" unique_id=1069627453]
 position = Vector2(13, 12.5)
@@ -398,9 +409,12 @@ shape = SubResource("RectangleShape2D_27q3a")
 [node name="Player" parent="." unique_id=1991125683 instance=ExtResource("9_k46bt")]
 z_index = 1
 position = Vector2(152, 308)
-rotation = 3.1415927
-scale = Vector2(2.055, -2.023)
+scale = Vector2(2.055, 2.023)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1208127980]
 position = Vector2(0.044708252, 6.380554)
 shape = SubResource("RectangleShape2D_fsh31")
+
+[node name="SomMasmorra" type="AudioStreamPlayer" parent="." unique_id=1519279950]
+stream = ExtResource("10_fsh31")
+parameters/looping = true

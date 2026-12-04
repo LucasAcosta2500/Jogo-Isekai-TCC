@@ -2,11 +2,13 @@
 
 [ext_resource type="PackedScene" uid="uid://jjs2mk2a2k6u" path="res://character_body_2d.tscn" id="1_q8py7"]
 [ext_resource type="Texture2D" uid="uid://c11d4jqy05y78" path="res://area_interna_castelo.png" id="1_sv4ab"]
+[ext_resource type="AudioStream" uid="uid://dp4xphe3y7d57" path="res://audio/passos_castelo.mp3" id="2_auiyx"]
 [ext_resource type="Texture2D" uid="uid://boprwg1vojdoj" path="res://Personagens Jogo (TCC)/baú_tesouro_pixelado_detalhado.png" id="2_eaf25"]
 [ext_resource type="Texture2D" uid="uid://c0jh02g0hmlhx" path="res://Personagens Jogo (TCC)/Elizabeth (Character SpriteSheet).png" id="3_1lqsc"]
 [ext_resource type="Texture2D" uid="uid://do1k7u8ely5fv" path="res://Cavaleira do Castelo #1 (Character SpriteSheet).png" id="4_ufpom"]
 [ext_resource type="Texture2D" uid="uid://kdpsf6w4q4p8" path="res://Cavaleira do Castelo #2 (Character SpriteSheet).png" id="5_7ivbj"]
 [ext_resource type="Texture2D" uid="uid://chq2buiy6u4mk" path="res://Cavaleiro do Castelo #1 (Character SpriteSheet).png" id="6_475s6"]
+[ext_resource type="Script" uid="uid://c2bqrwxok521a" path="res://BatalhaTreinador.gd" id="6_a3e10"]
 [ext_resource type="Texture2D" uid="uid://clc7fu302t6yp" path="res://Cavaleiro do Castelo #2(Character SpriteSheet).png" id="7_cfy4t"]
 [ext_resource type="Texture2D" uid="uid://c727rwb65pt4r" path="res://Arqueira do Castelo #1 (Character SpriteSheet).png" id="8_8qdyg"]
 [ext_resource type="Texture2D" uid="uid://brgp1uypt8qqf" path="res://Arqueira do Castelo #2 (Character SpriteSheet).png" id="9_q8py7"]
@@ -20,10 +22,10 @@ size = Vector2(30.327637, 49)
 size = Vector2(107, 107)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1lqsc"]
-size = Vector2(105, 329)
+size = Vector2(101.5, 273.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_baegv"]
-size = Vector2(104, 332)
+size = Vector2(102, 270)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b0oeq"]
 size = Vector2(1530, 289)
@@ -384,13 +386,16 @@ size = Vector2(76, 24)
 [node name="Player" parent="." unique_id=1991125683 instance=ExtResource("1_q8py7")]
 z_index = 1
 position = Vector2(751, 578)
-rotation = -3.1415925
-scale = Vector2(1.918, -2.022)
+scale = Vector2(1.918, 2.022)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=443517057]
 position = Vector2(0.044708252, 6.380554)
 scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("RectangleShape2D_rktx5")
+
+[node name="SomPassosCastelo" type="AudioStreamPlayer" parent="Player" unique_id=1728214623]
+stream = ExtResource("2_auiyx")
+parameters/looping = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1413254681]
 position = Vector2(758.0002, 270.00003)
@@ -411,11 +416,11 @@ shape = SubResource("RectangleShape2D_eaf25")
 [node name="StaticBody2D" type="StaticBody2D" parent="AreaInternaCastelo" unique_id=1562757698]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreaInternaCastelo/StaticBody2D" unique_id=779580662]
-position = Vector2(192.5, 84.5)
+position = Vector2(191.25, 74.75)
 shape = SubResource("RectangleShape2D_1lqsc")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="AreaInternaCastelo/StaticBody2D" unique_id=1911898898]
-position = Vector2(-193, 86)
+position = Vector2(-193, 76)
 shape = SubResource("RectangleShape2D_baegv")
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="AreaInternaCastelo/StaticBody2D" unique_id=1464047644]
@@ -530,6 +535,7 @@ position = Vector2(-4.5, -9)
 shape = SubResource("RectangleShape2D_j4tqy")
 
 [node name="Area2D" type="Area2D" parent="ElizabethCasteloPrincesa" unique_id=1128474989]
+script = ExtResource("6_a3e10")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ElizabethCasteloPrincesa/Area2D" unique_id=740431158]
 position = Vector2(-4.5, 13.5)
@@ -561,6 +567,7 @@ position = Vector2(27.5, -19)
 shape = SubResource("RectangleShape2D_od7if")
 
 [node name="Area2D" type="Area2D" parent="CavaleiraCastelo1" unique_id=930703008]
+script = ExtResource("6_a3e10")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CavaleiraCastelo1/Area2D" unique_id=298764750]
 position = Vector2(1.5, -7)
@@ -592,6 +599,7 @@ position = Vector2(26.5, -20.5)
 shape = SubResource("RectangleShape2D_3dtbp")
 
 [node name="Area2D" type="Area2D" parent="CavaleiraCastelo2" unique_id=1728417705]
+script = ExtResource("6_a3e10")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CavaleiraCastelo2/Area2D" unique_id=595398609]
 position = Vector2(1, -10)
@@ -627,6 +635,7 @@ position = Vector2(23.5, -17)
 shape = SubResource("RectangleShape2D_kgk4e")
 
 [node name="Area2D" type="Area2D" parent="CavaleiroCastelo1" unique_id=794233009]
+script = ExtResource("6_a3e10")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CavaleiroCastelo1/Area2D" unique_id=1541194434]
 position = Vector2(-1.5, -5)
@@ -662,6 +671,7 @@ position = Vector2(21.5, -17.5)
 shape = SubResource("RectangleShape2D_65y3c")
 
 [node name="Area2D" type="Area2D" parent="CavaleiroCastelo2" unique_id=1555723652]
+script = ExtResource("6_a3e10")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CavaleiroCastelo2/Area2D" unique_id=1626421437]
 position = Vector2(-2.5, -7)
@@ -701,6 +711,7 @@ position = Vector2(-30, 12.5)
 shape = SubResource("RectangleShape2D_h3r3r")
 
 [node name="Area2D" type="Area2D" parent="ArqueiraCastelo1" unique_id=1412330393]
+script = ExtResource("6_a3e10")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ArqueiraCastelo1/Area2D" unique_id=1609833971]
 position = Vector2(12, 38.5)
@@ -740,6 +751,7 @@ position = Vector2(-33, 7.5)
 shape = SubResource("RectangleShape2D_s1vtq")
 
 [node name="Area2D" type="Area2D" parent="ArqueiraCastelo2" unique_id=415512606]
+script = ExtResource("6_a3e10")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ArqueiraCastelo2/Area2D" unique_id=1236998802]
 position = Vector2(-23, 24.5)
@@ -783,6 +795,7 @@ position = Vector2(17, 15)
 shape = SubResource("RectangleShape2D_eoqa7")
 
 [node name="Area2D" type="Area2D" parent="ArqueiroCastelo1" unique_id=836771447]
+script = ExtResource("6_a3e10")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ArqueiroCastelo1/Area2D" unique_id=1488127926]
 position = Vector2(7, 28)
@@ -826,6 +839,7 @@ position = Vector2(33, 7)
 shape = SubResource("RectangleShape2D_7qev1")
 
 [node name="Area2D" type="Area2D" parent="ArqueiroCastelo2" unique_id=916551249]
+script = ExtResource("6_a3e10")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ArqueiroCastelo2/Area2D" unique_id=417676657]
 position = Vector2(-10, 31)

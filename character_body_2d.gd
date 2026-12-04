@@ -5,6 +5,15 @@ extends CharacterBody2D
 
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 
+@onready var som_passos: AudioStreamPlayer = get_node_or_null("SomPassos")
+@onready var som_areia: AudioStreamPlayer = get_node_or_null("SomPassosAreia")
+@onready var som_castelo: AudioStreamPlayer = get_node_or_null("SomPassosCastelo")
+@onready var area_praia: Area2D = get_node_or_null("../Praia/Area2D")
+@onready var som_caverna: AudioStreamPlayer = get_node_or_null("SomPassosCaverna")
+@onready var som_jardim: AudioStreamPlayer = get_node_or_null("SomPassosJardim")
+
+@onready var area_jardim: Area2D = get_node_or_null("../JardimMedieval/SomFonte/Area2D")
+
 var last_direction: String = "down"
 
 
@@ -33,7 +42,7 @@ func _physics_process(_delta: float) -> void:
 	move_and_slide()
 	salvar_posicao()
 
-	
+	atualizar_som_passos(direction)
 
 	if direction.x != 0:
 		if direction.x > 0:
@@ -153,3 +162,102 @@ func verificar_caverna():
 		return false
 
 	return area_caverna.overlaps_body(self)
+	
+func atualizar_som_passos(direction: Vector2):
+
+	var mapa = get_tree().current_scene.scene_file_path
+
+	var na_praia = false
+	var no_jardim = false
+
+	if area_praia != null:
+		na_praia = area_praia.overlaps_body(self)
+
+	if area_jardim != null:
+		no_jardim = area_jardim.overlaps_body(self)
+
+	if direction == Vector2.ZERO:
+		if som_passos != null:
+			som_passos.stop()
+
+		if som_areia != null:
+			som_areia.stop()
+
+		if som_castelo != null:
+			som_castelo.stop()
+
+		if som_caverna != null:
+			som_caverna.stop()
+
+		if som_jardim != null:
+			som_jardim.stop()
+
+		return
+
+	if mapa == "res://map03.tscn":
+
+		if som_passos != null:
+			som_passos.stop()
+
+		if som_areia != null:
+			som_areia.stop()
+
+		if som_castelo != null and not som_castelo.playing:
+			som_castelo.play()
+
+	elif mapa == "res://map02.tscn":
+
+		if som_caverna != null and not som_caverna.playing:
+			som_caverna.play()
+
+	elif mapa == "res://map01.tscn":
+
+		if no_jardim:
+
+			if som_passos != null:
+				som_passos.stop()
+
+			if som_areia != null:
+				som_areia.stop()
+
+			if som_jardim != null and not som_jardim.playing:
+				som_jardim.play()
+
+		elif na_praia:
+
+			if som_passos != null:
+				som_passos.stop()
+
+			if som_jardim != null:
+				som_jardim.stop()
+
+			if som_areia != null and not som_areia.playing:
+				som_areia.play()
+
+		else:
+
+			if som_areia != null:
+				som_areia.stop()
+
+			if som_jardim != null:
+				som_jardim.stop()
+
+			if som_passos != null and not som_passos.playing:
+				som_passos.play()
+
+	else:
+
+		if som_passos != null:
+			som_passos.stop()
+
+		if som_areia != null:
+			som_areia.stop()
+
+		if som_castelo != null:
+			som_castelo.stop()
+
+		if som_caverna != null:
+			som_caverna.stop()
+
+		if som_jardim != null:
+			som_jardim.stop()
