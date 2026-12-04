@@ -33,6 +33,7 @@ extends Node
 @onready var player_character: AnimatedSprite2D = $"../Player/CharacterSprite"
 @onready var enemy_character: AnimatedSprite2D = $"../WildCreature/CreatureSprite"
 @onready var allied_character: AnimatedSprite2D = $"../AlliedCreature/CreatureSprite"
+@onready var trainer_character: AnimatedSprite2D = $"../CreatureTrainer/AnimatedSprite2D"
 
 # =====================================================
 # DADOS DA BATALHA
@@ -43,6 +44,16 @@ var current_turn = "player"
 
 var battle_type = "wild"
 var ambiente_batalha = "gramado"
+
+# =====================================================
+# NÍVEIS DE DIFICULDADE POR REGIÃO
+# =====================================================
+
+var nivel_minimo_regiao = 1
+var nivel_maximo_regiao = 3
+
+var nivel_treinador_inimigo = 1
+var nivel_criatura_inimiga = 1
 
 var primeira_batalha = true
 
@@ -121,6 +132,14 @@ var criatura_planta = CreatureData.new()
 var criatura_fogo = CreatureData.new()
 var criatura_agua = CreatureData.new()
 var criatura_gelo = CreatureData.new()
+var criatura_treinador: CreatureData
+
+func obter_criatura_inimiga() -> CreatureData:
+
+	if battle_type == "trainer":
+		return criatura_treinador
+
+	return criatura_selvagem
 
 func _ready():
 
@@ -150,9 +169,12 @@ func _ready():
 
 	configurar_creatures()
 
-	posicionar_personagens()
-
 	battle_type = get_tree().get_meta("tipo_batalha", "wild")
+	ambiente_batalha = get_tree().get_meta("ambiente_batalha", "gramado")
+
+	configurar_niveis_regiao()
+
+	posicionar_personagens()
 
 	iniciar_batalha()
 
@@ -184,10 +206,20 @@ func configurar_interface():
 	
 func posicionar_personagens():
 
+	# Jogador
 	player.position = Vector2(-324, 117)
 
+	# Criatura inimiga
 	wild_creature.position = Vector2(115, 140)
 
+	# Criatura aliada
+	$"../AlliedCreature".position = Vector2(-159, 138)
+
+	# Treinador inimigo
+	$"../CreatureTrainer".position = Vector2(290, 122)
+	
+
+	# Direção dos personagens
 	player_sprite.flip_h = false
 	creature_sprite.flip_h = true
 	
@@ -262,6 +294,165 @@ func configurar_creatures():
 	criatura_gelo.ataque = 19
 	criatura_gelo.defesa = 15
 	criatura_gelo.especial = 22
+	
+func configurar_niveis_regiao():
+
+	var mapa = get_tree().get_meta(
+		"mapa_origem_batalha",
+		GameData.mapa_atual
+	)
+
+	var nome_treinador = get_tree().get_meta(
+		"treinador_inimigo",
+		""
+	)
+
+	# =====================================
+	# BATALHAS SELVAGENS
+	# =====================================
+
+	if battle_type == "wild":
+
+		match mapa:
+			"res://map01.tscn":
+				nivel_criatura_inimiga = 1
+
+			"res://map02.tscn":
+				nivel_criatura_inimiga = randi_range(4, 5)
+
+			"res://map03.tscn":
+				nivel_criatura_inimiga = randi_range(5, 7)
+
+			"res://map04.tscn":
+				nivel_criatura_inimiga = randi_range(7, 10)
+
+		print("NÍVEL DA CRIATURA SELVAGEM: ", nivel_criatura_inimiga)
+		return
+
+	# =====================================
+	# VILA
+	# =====================================
+
+	if mapa == "res://map01.tscn":
+
+		if nome_treinador == "AnneCamponesa":
+			nivel_treinador_inimigo = 3
+		else:
+			nivel_treinador_inimigo = 2
+
+	# =====================================
+	# CAVERNA
+	# =====================================
+
+	elif mapa == "res://map02.tscn":
+
+		if nome_treinador == "KragorCaverna":
+			nivel_treinador_inimigo = 5
+		else:
+			nivel_treinador_inimigo = 4
+
+	# =====================================
+	# CASTELO
+	# =====================================
+
+	elif mapa == "res://map03.tscn":
+
+		if nome_treinador == "ElizabethCasteloPrincesa":
+			nivel_treinador_inimigo = 7
+
+		elif nome_treinador.contains("Arqueir"):
+			nivel_treinador_inimigo = 5
+
+		elif nome_treinador.contains("Cavaleir"):
+			nivel_treinador_inimigo = 6
+
+	# =====================================
+	# MASMORRA
+	# =====================================
+
+	elif mapa == "res://map04.tscn":
+
+		if nome_treinador == "MordrakMasmorra":
+			nivel_treinador_inimigo = 10
+		else:
+			nivel_treinador_inimigo = randi_range(7, 9)
+
+	# A criatura terá o mesmo nível do treinador
+	nivel_criatura_inimiga = nivel_treinador_inimigo
+
+	print("REGIÃO: ", mapa)
+	print("TREINADOR: ", nome_treinador)
+	print("NÍVEL DO TREINADOR: ", nivel_treinador_inimigo)
+	print("NÍVEL DA CRIATURA INIMIGA: ", nivel_criatura_inimiga)
+func aplicar_nivel_criatura(criatura: CreatureData):
+
+	var diferenca = criatura.nivel - 5
+
+	criatura.hp_max = max(1, criatura.hp_max + diferenca * 10)
+	criatura.ataque = max(1, criatura.ataque + diferenca * 3)
+	criatura.defesa = max(1, criatura.defesa + diferenca * 2)
+	criatura.especial = max(1, criatura.especial + diferenca * 2)
+	criatura.velocidade = max(1, criatura.velocidade + diferenca * 2)
+
+	criatura.hp = criatura.hp_max
+	
+func sortear_criatura_treinador() -> void:
+
+	var mapa = get_tree().get_meta(
+		"mapa_origem_batalha",
+		GameData.mapa_atual
+	)
+
+	var criaturas_disponiveis: Array[CreatureData] = []
+
+	match mapa:
+
+		"res://map01.tscn":
+			criaturas_disponiveis = [
+				criatura_terra,
+				criatura_planta,
+				criatura_agua
+			]
+
+		"res://map02.tscn":
+			criaturas_disponiveis = [
+				criatura_gelo,
+				criatura_agua,
+				criatura_terra
+			]
+
+		"res://map03.tscn":
+			criaturas_disponiveis = [
+				criatura_fogo,
+				criatura_agua,
+				criatura_planta
+			]
+
+		"res://map04.tscn":
+			criaturas_disponiveis = [
+				criatura_fogo,
+				criatura_gelo,
+				criatura_terra
+			]
+
+	if criaturas_disponiveis.is_empty():
+		push_error("Nenhuma criatura configurada para esta região!")
+		return
+
+	var indice = randi_range(
+		0,
+		criaturas_disponiveis.size() - 1
+	)
+
+	criatura_treinador = criaturas_disponiveis[indice].duplicate(true)
+
+	criatura_treinador.nivel = nivel_criatura_inimiga
+
+	aplicar_nivel_criatura(criatura_treinador)
+
+	print("CRIATURA DO TREINADOR: ", criatura_treinador.nome)
+	print("ELEMENTO: ", criatura_treinador.elemento)
+	print("NÍVEL: ", criatura_treinador.nivel)
 	
 func calcular_multiplicador(atacante:String, defensor:String) -> float:
 
@@ -340,7 +531,16 @@ func sortear_creature_selvagem():
 			2:
 				criatura_selvagem = criatura_agua
 
+# Cria uma cópia para não alterar a espécie original
+	criatura_selvagem = criatura_selvagem.duplicate(true) as CreatureData
+
+# Aplica o nível sorteado
+	criatura_selvagem.nivel = nivel_criatura_inimiga
+
+	aplicar_nivel_criatura(criatura_selvagem)
+
 	print("CRIATURA SORTEADA: ", criatura_selvagem.nome)
+	print("NÍVEL DA CRIATURA: ", criatura_selvagem.nivel)
 
 func selecionar_criatura_visual(nome_criatura: String):
 
@@ -398,21 +598,22 @@ func selecionar_sprite_inimigo(nome_criatura: String):
 
 func animar_ataque_inimigo():
 
+	var inimigo = obter_criatura_inimiga()
+
+	if inimigo == null:
+		return
+
 	var animacao = ""
 
-	match criatura_selvagem.elemento:
+	match inimigo.elemento:
 		"Fogo":
 			animacao = "fogo_attack"
-
 		"Água":
 			animacao = "agua_attack"
-
 		"Planta":
 			animacao = "planta_attack"
-
 		"Gelo":
 			animacao = "gelo_attack"
-
 		"Terra":
 			animacao = "terra_attack"
 
@@ -420,7 +621,7 @@ func animar_ataque_inimigo():
 		enemy_character.play(animacao)
 		await enemy_character.animation_finished
 
-	selecionar_sprite_inimigo(criatura_selvagem.nome)
+	selecionar_sprite_inimigo(inimigo.nome)
 
 func animar_ataque_jogador():
 
@@ -489,29 +690,79 @@ func iniciar_batalha():
 
 	battle_finished = false
 
-	# Primeira batalha do jogo
 	if primeira_batalha:
 		creature_ativa = -1
 		player_has_creature = false
 
-	sortear_creature_selvagem()
-	atualizar_sprite_selvagem()
-	print("Criatura sorteada: ", criatura_selvagem.nome)
+	# Sorteia o inimigo conforme o tipo de batalha
+	if battle_type == "trainer":
 
+		atualizar_sprite_treinador()
+		sortear_criatura_treinador()
+
+		if criatura_treinador == null:
+			push_error("Não foi possível selecionar a criatura do treinador!")
+			return
+
+		mostrar_texto(
+			" " + str(get_tree().get_meta("treinador_inimigo", "Treinador")) +
+			" enviou " + criatura_treinador.nome + "!"
+		)
+
+	else:
+
+		sortear_creature_selvagem()
+		atualizar_sprite_selvagem()
+
+		mostrar_texto("Uma " + criatura_selvagem.nome + " apareceu!")
+
+	# Visibilidade dos personagens
 	player_sprite.visible = true
 	player_character.play("Idle")
+
 	allied_character.visible = creature_ativa >= 0 and creature_ativa < creatures.size()
 
-	# Mostra a criatura selvagem
 	wild_creature.visible = true
 	enemy_character.visible = true
 
-	mostrar_texto("Uma " + criatura_selvagem.nome + " apareceu!")
+	# O treinador só aparece em batalhas contra NPCs
+	$"../CreatureTrainer".visible = battle_type == "trainer"
+
+	if battle_type == "trainer":
+		selecionar_sprite_inimigo(criatura_treinador.nome)
 
 	atualizar_barras_hp()
 
 	player_turn()
 	
+func atualizar_sprite_treinador():
+
+	var frames = get_tree().get_meta(
+		"sprite_frames_treinador",
+		null
+	)
+
+	var animacao = get_tree().get_meta(
+		"animacao_treinador",
+		""
+	)
+
+	if frames == null:
+		push_warning("Sprite do treinador não foi recebido!")
+		return
+
+	trainer_character.sprite_frames = frames
+
+	if animacao != "" and trainer_character.sprite_frames.has_animation(animacao):
+
+		trainer_character.play(animacao)
+
+		# Faz o treinador olhar para a esquerda
+		trainer_character.flip_h = true
+
+	else:
+		push_warning("Animação do treinador não encontrada: " + animacao)
+
 func mostrar_texto(texto):
 
 	dialogue.text = texto
@@ -559,9 +810,18 @@ func enemy_turn():
 	current_turn = "enemy"
 	bloquear_botoes(true)
 
-	processar_status(criatura_selvagem)
+	var inimigo = obter_criatura_inimiga()
+
+	if inimigo == null:
+		return
+
+	processar_status(inimigo)
 
 	if battle_finished:
+		return
+
+	if inimigo.is_defeated():
+		victory()
 		return
 
 	await get_tree().create_timer(1.0).timeout
@@ -599,10 +859,16 @@ func atacar():
 			creatures[creature_ativa].nome
 		)
 
+	# Obtém a criatura inimiga correta
+	var inimigo = obter_criatura_inimiga()
+
+	if inimigo == null:
+		return
+
 	# Calcula a vantagem elemental
 	var multiplicador = calcular_multiplicador(
 		elemento_atacante,
-		criatura_selvagem.elemento
+		inimigo.elemento
 	)
 
 	# Calcula o dano e o crítico
@@ -617,22 +883,21 @@ func atacar():
 	elif multiplicador < 1:
 		mostrar_texto("Não foi muito efetivo...")
 
-	# Aplica o dano na criatura selvagem
-	criatura_selvagem.receive_damage(damage)
+	# Aplica o dano na criatura inimiga
+	inimigo.receive_damage(damage)
 
 	atualizar_barras_hp()
 
 	if jogador_esta_lutando():
-		mostrar_texto("Você atacou a Criatura!")
+		mostrar_texto("Você atacou a criatura inimiga!")
 	else:
 		mostrar_texto(creatures[creature_ativa].nome + " atacou!")
 
 	# Verifica se o inimigo foi derrotado
-	if criatura_selvagem.is_defeated():
+	if inimigo.is_defeated():
 		victory()
 		return
 
-	# Inicia o turno inimigo
 	await get_tree().create_timer(1.0).timeout
 
 	enemy_turn()
@@ -642,7 +907,12 @@ func enemy_attack():
 	if battle_finished:
 		return
 
-	var damage = criatura_selvagem.ataque
+	var inimigo = obter_criatura_inimiga()
+
+	if inimigo == null:
+		return
+
+	var damage = inimigo.ataque
 
 	await animar_ataque_inimigo()
 
@@ -658,14 +928,13 @@ func enemy_attack():
 
 		player_hp -= damage
 		player_hp = max(player_hp, 0)
+
 		atualizar_barras_hp()
 
-		mostrar_texto("A Creature selvagem atacou você!")
+		mostrar_texto("A criatura inimiga atacou você!")
 
 		if player_hp <= 0:
-
 			defeat()
-
 			return
 
 	else:
@@ -676,18 +945,24 @@ func enemy_attack():
 			damage = 1
 
 		creatures[creature_ativa].receive_damage(damage)
+
 		atualizar_barras_hp()
 
-		mostrar_texto("A Creature selvagem atacou " + creatures[creature_ativa].nome + "!")
+		mostrar_texto(
+			"A criatura inimiga atacou " +
+			creatures[creature_ativa].nome + "!"
+		)
 
 		if creatures[creature_ativa].is_defeated():
-
 			escolher_nova_creature()
-
 			return
 
 	await get_tree().create_timer(1.0).timeout
-	selecionar_sprite_inimigo(criatura_selvagem.nome)
+
+	var inimigo_atual = obter_criatura_inimiga()
+
+	if inimigo_atual != null:
+		selecionar_sprite_inimigo(inimigo_atual.nome)
 
 	player_turn()
 	
@@ -849,13 +1124,16 @@ func atualizar_barras_hp():
 
 	# Vida da criatura inimiga
 	if enemy_hp_bar != null:
-		if criatura_selvagem != null:
+
+		var inimigo = obter_criatura_inimiga()
+
+		if inimigo != null:
 			enemy_hp_bar.visible = true
-			enemy_hp_bar.max_value = criatura_selvagem.hp_max
-			enemy_hp_bar.value = criatura_selvagem.hp
+			enemy_hp_bar.max_value = inimigo.hp_max
+			enemy_hp_bar.value = inimigo.hp
 		else:
 			enemy_hp_bar.visible = false
-
+	
 	# Vida do treinador inimigo
 	if enemy_trainer_hp_bar != null:
 		if battle_type == "trainer":

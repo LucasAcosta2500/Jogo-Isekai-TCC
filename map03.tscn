@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://brgp1uypt8qqf" path="res://Arqueira do Castelo #2 (Character SpriteSheet).png" id="9_q8py7"]
 [ext_resource type="Texture2D" uid="uid://buyuu40mb2osh" path="res://Arqueiro do Castelo #1 (Character SpriteSheet).png" id="10_auiyx"]
 [ext_resource type="Texture2D" uid="uid://b0v7puarevbmi" path="res://Arqueiro do Castelo #2 (Character SpriteSheet).png" id="11_a3e10"]
+[ext_resource type="AudioStream" uid="uid://ct2gqd5o624kj" path="res://audio/_castelo.mp3" id="15_kltm3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rktx5"]
 size = Vector2(30.327637, 49)
@@ -844,3 +845,8 @@ script = ExtResource("6_a3e10")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ArqueiroCastelo2/Area2D" unique_id=417676657]
 position = Vector2(-10, 31)
 shape = SubResource("RectangleShape2D_g2bh7")
+
+[node name="MusicaCastelo" type="AudioStreamPlayer" parent="." unique_id=1091107149]
+stream = ExtResource("15_kltm3")
+autoplay = true
+parameters/looping = true

@@ -44,6 +44,7 @@
 [ext_resource type="Texture2D" uid="uid://bdghtfhi3anqd" path="res://Personagens Jogo (TCC)/Prisioneiro da Masmorra #2 (Character SpriteSheet).png" id="42_qukrj"]
 [ext_resource type="Texture2D" uid="uid://ch3qx6yfp1prp" path="res://Personagens Jogo (TCC)/Prisioneiro da Masmorra #3 (Character SpriteSheet).png" id="43_r3d43"]
 [ext_resource type="Script" uid="uid://byoqmpre3gvxu" path="res://battle_manager.gd" id="44_b0mnc"]
+[ext_resource type="AudioStream" uid="uid://c0sdoa8fkpff7" path="res://audio/Música_Batalha1.mp3" id="45_sjjyw"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h1op0"]
 bg_color = Color(0.14901961, 0.20392157, 0.28627452, 1)
@@ -2674,22 +2675,22 @@ size = Vector2(56, 106)
 [node name="Battle3" type="Node2D" unique_id=450492400]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=580697171]
-position = Vector2(566.5, 320)
+position = Vector2(10, -21)
 scale = Vector2(0.48107398, 0.7838542)
 
 [node name="PraiaBatalha" type="Sprite2D" parent="." unique_id=597490171]
-position = Vector2(566.49994, 523)
-scale = Vector2(0.50660205, 0.31510413)
+position = Vector2(10, 202.5)
+scale = Vector2(0.50660205, 0.27571616)
 texture = ExtResource("1_ikomq")
 
 [node name="MarOceano" type="Sprite2D" parent="." unique_id=1036500453]
-position = Vector2(566.49994, 377.75)
-scale = Vector2(0.46113774, 0.04023436)
+position = Vector2(10, 88.75)
+scale = Vector2(0.46113774, 0.037109375)
 texture = ExtResource("2_ioqjd")
 
 [node name="Céu" type="Sprite2D" parent="." unique_id=1961901243]
-position = Vector2(566.5, 174.49998)
-scale = Vector2(0.74934894, 0.34667966)
+position = Vector2(10, -149.50002)
+scale = Vector2(0.75, 0.418)
 texture = ExtResource("3_cdchf")
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=1074944126]
@@ -2758,9 +2759,9 @@ metadata/_edit_use_anchors_ = true
 anchors_preset = -1
 anchor_top = 0.033950616
 anchor_bottom = 0.033950616
-offset_left = 4.0
+offset_left = 16.0
 offset_top = 495.0
-offset_right = 1134.0
+offset_right = 1146.0
 offset_bottom = 562.0
 metadata/_edit_use_anchors_ = true
 
@@ -2852,7 +2853,7 @@ metadata/_edit_use_anchors_ = true
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=1819514694]
 z_index = 2
-position = Vector2(237, 452)
+position = Vector2(-324, 117)
 
 [node name="CharacterSprite" type="AnimatedSprite2D" parent="Player" unique_id=1121387953]
 position = Vector2(7, -13.999999)
@@ -2866,7 +2867,7 @@ shape = SubResource("RectangleShape2D_lj8vy")
 
 [node name="WildCreature" type="CharacterBody2D" parent="." unique_id=218996880]
 z_index = 2
-position = Vector2(676, 481)
+position = Vector2(115, 140)
 
 [node name="CreatureSprite" type="AnimatedSprite2D" parent="WildCreature" unique_id=330891749]
 z_index = 1
@@ -2881,7 +2882,7 @@ position = Vector2(3, 2)
 shape = SubResource("RectangleShape2D_j2agk")
 
 [node name="AlliedCreature" type="CharacterBody2D" parent="." unique_id=524095640]
-position = Vector2(402, 480)
+position = Vector2(-159, 138)
 
 [node name="CreatureSprite" type="AnimatedSprite2D" parent="AlliedCreature" unique_id=805241951]
 z_index = 1
@@ -2896,7 +2897,7 @@ position = Vector2(3, 0)
 shape = SubResource("RectangleShape2D_naclr")
 
 [node name="CreatureTrainer" type="CharacterBody2D" parent="." unique_id=135427728]
-position = Vector2(851, 463)
+position = Vector2(290, 122)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CreatureTrainer" unique_id=988591220]
 z_index = 1
@@ -2913,3 +2914,8 @@ shape = SubResource("RectangleShape2D_0ksyt")
 [node name="BattleManager" type="Node2D" parent="." unique_id=1734461293]
 position = Vector2(2, -8)
 script = ExtResource("44_b0mnc")
+
+[node name="MusicaBatalha" type="AudioStreamPlayer" parent="." unique_id=676295827]
+stream = ExtResource("45_sjjyw")
+autoplay = true
+parameters/looping = true

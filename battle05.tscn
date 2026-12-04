@@ -41,6 +41,7 @@
 [ext_resource type="Texture2D" uid="uid://7tkjrpcab1m" path="res://Personagens Jogo (TCC)/Prisioneiro da Masmorra #1 (Character SpriteSheet).png" id="39_bu53q"]
 [ext_resource type="Texture2D" uid="uid://bdghtfhi3anqd" path="res://Personagens Jogo (TCC)/Prisioneiro da Masmorra #2 (Character SpriteSheet).png" id="40_cduba"]
 [ext_resource type="Texture2D" uid="uid://ch3qx6yfp1prp" path="res://Personagens Jogo (TCC)/Prisioneiro da Masmorra #3 (Character SpriteSheet).png" id="41_5xto8"]
+[ext_resource type="AudioStream" uid="uid://dk1evhcbqqqw0" path="res://audio/Música_Batalha2.mp3" id="42_pl8nt"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pp1uh"]
 bg_color = Color(0.14901961, 0.20392157, 0.28627452, 1)
@@ -2675,8 +2676,8 @@ position = Vector2(575.5, 322.50003)
 scale = Vector2(0.73372394, 0.6142579)
 
 [node name="ParedeDeMasmorraComEstandartesVermelhos" type="Sprite2D" parent="." unique_id=90025416]
-position = Vector2(575.00006, 322.00003)
-scale = Vector2(0.7486979, 0.63085943)
+position = Vector2(575.00006, 321.50006)
+scale = Vector2(0.7486979, 0.63183606)
 texture = ExtResource("1_dsbfd")
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=1910363827]
@@ -2896,3 +2897,8 @@ animation = &"Kragor_Attack"
 z_index = 1
 position = Vector2(7, -3)
 shape = SubResource("RectangleShape2D_am8pi")
+
+[node name="MusicaBatalha" type="AudioStreamPlayer" parent="." unique_id=1892604651]
+stream = ExtResource("42_pl8nt")
+autoplay = true
+parameters/looping = true

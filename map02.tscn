@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://c2y1gggpqn1oh" path="res://audio/passos_caverna.mp3" id="2_c0sb2"]
 [ext_resource type="Texture2D" uid="uid://buesotmv7vj2e" path="res://Personagens Jogo (TCC)/formação_rochosa_de_gelo_pixelada-2.png" id="3_pfror"]
 [ext_resource type="Texture2D" uid="uid://cygjro1r8134h" path="res://Personagens Jogo (TCC)/formação_rochosa_de_gelo_pixelada-3.png" id="4_a7xwe"]
+[ext_resource type="AudioStream" uid="uid://b5dly008rb77a" path="res://audio/vento_caverna.mp3" id="4_cau22"]
 [ext_resource type="Texture2D" uid="uid://bys11j58v4rr4" path="res://Personagens Jogo (TCC)/formação_rochosa_de_gelo_pixelada-4.png" id="5_gidoi"]
 [ext_resource type="Texture2D" uid="uid://b87rmd0qqos7u" path="res://Personagens Jogo (TCC)/camada_neve.png" id="6_6phae"]
 [ext_resource type="Texture2D" uid="uid://luxe82cx85du" path="res://Personagens Jogo (TCC)/cabana_de_caverna.png" id="7_sybhp"]
@@ -386,6 +387,16 @@ shape = SubResource("RectangleShape2D_mqmxq")
 [node name="SomPassosCaverna" type="AudioStreamPlayer" parent="Player" unique_id=126328078]
 stream = ExtResource("2_c0sb2")
 volume_db = 12.0
+parameters/looping = true
+
+[node name="SomGoteira" type="AudioStreamPlayer" parent="." unique_id=264160435]
+stream = ExtResource("19_fs1by")
+autoplay = true
+parameters/looping = true
+
+[node name="SomVentoCaverna" type="AudioStreamPlayer" parent="." unique_id=398943019]
+stream = ExtResource("4_cau22")
+autoplay = true
 parameters/looping = true
 
 [node name="PontoEntradaCaverna2" type="Marker2D" parent="." unique_id=78395403]
@@ -1027,8 +1038,3 @@ script = ExtResource("14_vavvg")
 z_index = 1
 position = Vector2(-761.5, 73.5)
 shape = SubResource("RectangleShape2D_th836")
-
-[node name="SomGoteira" type="AudioStreamPlayer" parent="." unique_id=264160435]
-stream = ExtResource("19_fs1by")
-autoplay = true
-parameters/looping = true

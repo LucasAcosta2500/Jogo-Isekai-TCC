@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://bcdenme5fd61a" path="res://Prisioneiro da Masmorra #3 (Character SpriteSheet).png" id="8_oynmw"]
 [ext_resource type="PackedScene" uid="uid://jjs2mk2a2k6u" path="res://character_body_2d.tscn" id="9_k46bt"]
 [ext_resource type="AudioStream" uid="uid://500r58ei0mlj" path="res://audio/masmorra_.mp3" id="10_fsh31"]
+[ext_resource type="AudioStream" uid="uid://c6tvkpmdua1ck" path="res://audio/passos_masmorra.mp3" id="12_c5dhh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7stlr"]
 size = Vector2(204.13135, 136.0926)
@@ -414,6 +415,10 @@ scale = Vector2(2.055, 2.023)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1208127980]
 position = Vector2(0.044708252, 6.380554)
 shape = SubResource("RectangleShape2D_fsh31")
+
+[node name="SomPassosMasmorra" type="AudioStreamPlayer" parent="Player" unique_id=1690765729]
+stream = ExtResource("12_c5dhh")
+parameters/looping = true
 
 [node name="SomMasmorra" type="AudioStreamPlayer" parent="." unique_id=1519279950]
 stream = ExtResource("10_fsh31")

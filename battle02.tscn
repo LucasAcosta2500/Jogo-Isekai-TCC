@@ -44,6 +44,7 @@
 [ext_resource type="Texture2D" uid="uid://7tkjrpcab1m" path="res://Personagens Jogo (TCC)/Prisioneiro da Masmorra #1 (Character SpriteSheet).png" id="41_hsbd3"]
 [ext_resource type="Texture2D" uid="uid://bdghtfhi3anqd" path="res://Personagens Jogo (TCC)/Prisioneiro da Masmorra #2 (Character SpriteSheet).png" id="42_hq56d"]
 [ext_resource type="Texture2D" uid="uid://ch3qx6yfp1prp" path="res://Personagens Jogo (TCC)/Prisioneiro da Masmorra #3 (Character SpriteSheet).png" id="43_7lyk8"]
+[ext_resource type="AudioStream" uid="uid://dk1evhcbqqqw0" path="res://audio/Música_Batalha2.mp3" id="45_e22w1"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_58ylj"]
 bg_color = Color(0.14901961, 0.20392157, 0.28627452, 1)
@@ -2682,8 +2683,8 @@ scale = Vector2(0.42783502, 0.15386651)
 texture = ExtResource("1_v433f")
 
 [node name="ParedeCaverna" type="Sprite2D" parent="." unique_id=2020463351]
-position = Vector2(9.738062, -135.42627)
-scale = Vector2(0.74829537, 0.4113331)
+position = Vector2(10, -150.5)
+scale = Vector2(0.74829537, 0.44532126)
 texture = ExtResource("2_5fu1o")
 
 [node name="CamadaNeve" type="Sprite2D" parent="." unique_id=883639420]
@@ -2912,6 +2913,11 @@ shape = SubResource("RectangleShape2D_cftn4")
 [node name="BattleManager" type="Node2D" parent="." unique_id=9206438]
 position = Vector2(2, -8)
 script = ExtResource("15_xs3r7")
+
+[node name="MusicaBatalha" type="AudioStreamPlayer" parent="." unique_id=1972154256]
+stream = ExtResource("45_e22w1")
+autoplay = true
+parameters/looping = true
 
 [connection signal="pressed" from="UI/Atacar" to="BattleManager" method="_on_atacar_pressed"]
 [connection signal="pressed" from="UI/Fugir" to="BattleManager" method="_on_fugir_pressed"]

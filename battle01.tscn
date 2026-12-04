@@ -45,6 +45,7 @@
 [ext_resource type="Texture2D" uid="uid://7tkjrpcab1m" path="res://Personagens Jogo (TCC)/Prisioneiro da Masmorra #1 (Character SpriteSheet).png" id="36_i08yt"]
 [ext_resource type="Texture2D" uid="uid://bdghtfhi3anqd" path="res://Personagens Jogo (TCC)/Prisioneiro da Masmorra #2 (Character SpriteSheet).png" id="37_wowo2"]
 [ext_resource type="Texture2D" uid="uid://ch3qx6yfp1prp" path="res://Personagens Jogo (TCC)/Prisioneiro da Masmorra #3 (Character SpriteSheet).png" id="38_2i5qq"]
+[ext_resource type="AudioStream" uid="uid://c0sdoa8fkpff7" path="res://audio/Música_Batalha1.mp3" id="46_xoo1t"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_yu5u0"]
 atlas = ExtResource("1_rca84")
@@ -2551,7 +2552,7 @@ z_index = 1
 position = Vector2(5.9999704, -9)
 scale = Vector2(1.890625, 2.1640625)
 sprite_frames = SubResource("SpriteFrames_0t2xi")
-animation = &"Anne_Idle"
+animation = &"Camponesa1_Idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CreatureTrainer" unique_id=1685750073]
 z_index = 1
@@ -2731,12 +2732,17 @@ scale = Vector2(0.2918969, 0.1647963)
 texture = ExtResource("11_grbjn")
 
 [node name="MontanhasPixeladasEmTonsTerrosos2" type="Sprite2D" parent="." unique_id=128579468]
-position = Vector2(-307, 46.6875)
-scale = Vector2(0.23941067, 0.18145718)
+position = Vector2(-307, 36.499973)
+scale = Vector2(0.23941067, 0.20303869)
 texture = ExtResource("11_grbjn")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1935486071]
 position = Vector2(10, -24)
+
+[node name="MusicaBatalha" type="AudioStreamPlayer" parent="." unique_id=1285303599]
+stream = ExtResource("46_xoo1t")
+autoplay = true
+parameters/looping = true
 
 [connection signal="pressed" from="UI/Atacar" to="BattleManager" method="_on_atacar_pressed"]
 [connection signal="pressed" from="UI/Fugir" to="BattleManager" method="_on_fugir_pressed"]

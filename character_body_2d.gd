@@ -12,7 +12,11 @@ extends CharacterBody2D
 @onready var som_caverna: AudioStreamPlayer = get_node_or_null("SomPassosCaverna")
 @onready var som_jardim: AudioStreamPlayer = get_node_or_null("SomPassosJardim")
 
+@onready var som_masmorra = get_node_or_null("SomPassosMasmorra")
+
 @onready var area_jardim: Area2D = get_node_or_null("../JardimMedieval/SomFonte/Area2D")
+
+@onready var musica_map01: AudioStreamPlayer = get_node_or_null("../MusicaMap01")
 
 var last_direction: String = "down"
 
@@ -104,7 +108,6 @@ func _ready():
 		if gramado != null:
 			gramados.append(gramado)
 
-
 func verificar_gramado():
 	em_gramado = false
 
@@ -123,22 +126,35 @@ func _process(_delta):
 
 	if mapa == "res://map01.tscn":
 
-		if em_gramado and not batalha_iniciada:
+		if batalha_iniciada:
+			return
+
+		# Verifica primeiro se o jogador está na praia
+		if area_praia != null and area_praia.overlaps_body(self):
+
+			var chance = randi() % 1000
+
+			if chance < 2:
+				iniciar_batalha_praia()
+
+			return
+
+		# Caso não esteja na praia, verifica a grama
+		if em_gramado:
+
 			var chance = randi() % 1000
 
 			if chance < 2:
 				iniciar_batalha()
-				return
 
 	elif mapa == "res://map02.tscn":
 
 		if verificar_caverna() and not batalha_iniciada:
+
 			var chance = randi() % 1000
 
 			if chance < 2:
 				iniciar_batalha_caverna()
-				
-
 
 func iniciar_batalha():
 	batalha_iniciada = true
@@ -147,6 +163,19 @@ func iniciar_batalha():
 	get_tree().set_meta("ambiente_batalha", "gramado")
 
 	get_tree().change_scene_to_file("res://battle01.tscn")
+	
+func iniciar_batalha_praia():
+
+	batalha_iniciada = true
+
+	get_tree().set_meta(
+		"mapa_origem_batalha",
+		get_tree().current_scene.scene_file_path
+	)
+
+	get_tree().set_meta("ambiente_batalha", "praia")
+
+	get_tree().change_scene_to_file("res://battle03.tscn")
 	
 func iniciar_batalha_caverna():
 	batalha_iniciada = true
@@ -168,15 +197,26 @@ func atualizar_som_passos(direction: Vector2):
 	var mapa = get_tree().current_scene.scene_file_path
 
 	var na_praia = false
+	var musica_deve_tocar = mapa == "res://map01.tscn"
 	var no_jardim = false
 
 	if area_praia != null:
 		na_praia = area_praia.overlaps_body(self)
 
+	if musica_map01 != null:
+
+		if musica_deve_tocar and not na_praia:
+			if not musica_map01.playing:
+				musica_map01.play()
+		else:
+			if musica_map01.playing:
+				musica_map01.stop()
+
 	if area_jardim != null:
 		no_jardim = area_jardim.overlaps_body(self)
 
 	if direction == Vector2.ZERO:
+
 		if som_passos != null:
 			som_passos.stop()
 
@@ -192,6 +232,9 @@ func atualizar_som_passos(direction: Vector2):
 		if som_jardim != null:
 			som_jardim.stop()
 
+		if som_masmorra != null:
+			som_masmorra.stop()
+
 		return
 
 	if mapa == "res://map03.tscn":
@@ -202,15 +245,50 @@ func atualizar_som_passos(direction: Vector2):
 		if som_areia != null:
 			som_areia.stop()
 
+		if som_caverna != null:
+			som_caverna.stop()
+
+		if som_jardim != null:
+			som_jardim.stop()
+
+		if som_masmorra != null:
+			som_masmorra.stop()
+
 		if som_castelo != null and not som_castelo.playing:
 			som_castelo.play()
 
 	elif mapa == "res://map02.tscn":
 
+		if som_masmorra != null:
+			som_masmorra.stop()
+
 		if som_caverna != null and not som_caverna.playing:
 			som_caverna.play()
 
+	elif mapa == "res://map04.tscn":
+
+		if som_passos != null:
+			som_passos.stop()
+
+		if som_areia != null:
+			som_areia.stop()
+
+		if som_castelo != null:
+			som_castelo.stop()
+
+		if som_caverna != null:
+			som_caverna.stop()
+
+		if som_jardim != null:
+			som_jardim.stop()
+
+		if som_masmorra != null and not som_masmorra.playing:
+			som_masmorra.play()
+
 	elif mapa == "res://map01.tscn":
+
+		if som_masmorra != null:
+			som_masmorra.stop()
 
 		if no_jardim:
 
@@ -261,3 +339,6 @@ func atualizar_som_passos(direction: Vector2):
 
 		if som_jardim != null:
 			som_jardim.stop()
+
+		if som_masmorra != null:
+			som_masmorra.stop()
